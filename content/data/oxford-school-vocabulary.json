@@ -1,0 +1,194 @@
+{
+  "schema_version": "duo-v4-content-1.0",
+  "entries": [
+    {
+      "id": "oxford-p15-classroom",
+      "en": "classroom",
+      "translations": {
+        "ar-EG": "فصل",
+        "ar": "قاعة الصف",
+        "ru": "класс",
+        "tg": "синфхона",
+        "uz": "sinfxona"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-classroom.webp"
+    },
+    {
+      "id": "oxford-p15-auditorium",
+      "en": "auditorium",
+      "translations": {
+        "ar-EG": "قاعة احتفالات",
+        "ar": "قاعة احتفالات",
+        "ru": "актовый зал",
+        "tg": "толори ҷамъомад",
+        "uz": "majlislar zali"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-auditorium.webp"
+    },
+    {
+      "id": "oxford-p15-cafeteria",
+      "en": "cafeteria",
+      "translations": {
+        "ar-EG": "كافيتيريا",
+        "ar": "مقصف المدرسة",
+        "ru": "столовая",
+        "tg": "ошхона",
+        "uz": "oshxona"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-cafeteria.webp"
+    },
+    {
+      "id": "oxford-p15-lockers",
+      "en": "lockers",
+      "translations": {
+        "ar-EG": "خزائن مدرسية",
+        "ar": "خزائن مدرسية",
+        "ru": "шкафчики",
+        "tg": "ҷевонҳо",
+        "uz": "shkafchalar"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-lockers.webp"
+    },
+    {
+      "id": "oxford-p15-rest-rooms",
+      "en": "rest rooms",
+      "translations": {
+        "ar-EG": "حمامات",
+        "ar": "دورات مياه",
+        "ru": "туалеты",
+        "tg": "ҳоҷатхонаҳо",
+        "uz": "hojatxonalar"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-rest-rooms.webp"
+    },
+    {
+      "id": "oxford-p15-gym",
+      "en": "gym",
+      "translations": {
+        "ar-EG": "صالة رياضية",
+        "ar": "صالة رياضية",
+        "ru": "спортзал",
+        "tg": "толори варзиш",
+        "uz": "sport zali"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-gym.webp"
+    },
+    {
+      "id": "oxford-p15-principal",
+      "en": "principal",
+      "translations": {
+        "ar-EG": "مدير المدرسة",
+        "ar": "مدير المدرسة",
+        "ru": "директор",
+        "tg": "директор",
+        "uz": "direktor"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-principal.webp"
+    },
+    {
+      "id": "oxford-p15-track",
+      "en": "track",
+      "translations": {
+        "ar-EG": "مضمار الجري",
+        "ar": "مضمار",
+        "ru": "беговая дорожка",
+        "tg": "роҳи давидан",
+        "uz": "yugurish yo‘lagi"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-track.webp"
+    },
+    {
+      "id": "oxford-p15-coach",
+      "en": "coach",
+      "translations": {
+        "ar-EG": "مدرب رياضي",
+        "ar": "مدرب رياضي",
+        "ru": "тренер",
+        "tg": "мураббӣ",
+        "uz": "murabbiy"
+      },
+      "category": "school",
+      "source": {
+        "book": "Oxford Picture Dictionary English-Russian",
+        "pdf_page": 15,
+        "printed_page": 5
+      },
+      "translation_source": "English-Russian book label plus assistant-curated translations",
+      "translation_status": "draft-needs-native-review",
+      "reference_source": "Oxford English-Russian picture dictionary",
+      "image": "images/oxford-p15-coach.webp"
+    }
+  ]
+}

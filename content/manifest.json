@@ -1,0 +1,58 @@
+{
+  "schema_version": "duo-v4-content-1.0",
+  "content_revision": "2026-12-02.3",
+  "title": "Duo V4 book-based picture vocabulary",
+  "languages": [
+    {
+      "code": "en",
+      "name": "English"
+    },
+    {
+      "code": "ar-EG",
+      "name": "Egyptian Arabic"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic Fusha"
+    },
+    {
+      "code": "ru",
+      "name": "Russian"
+    },
+    {
+      "code": "tg",
+      "name": "Tajik"
+    },
+    {
+      "code": "uz",
+      "name": "Uzbek"
+    }
+  ],
+  "packs": [
+    {
+      "id": "core-picture-vocabulary",
+      "file": "data/core-vocabulary.json",
+      "count": 991
+    },
+    {
+      "id": "oxford-school-picture-vocabulary",
+      "file": "data/oxford-school-vocabulary.json",
+      "count": 9
+    }
+  ],
+  "images": {
+    "base_path": ".",
+    "offline_required": true,
+    "count": 1000
+  },
+  "counts": {
+    "entries": 1000,
+    "DK_book_entries": 919,
+    "Oxford_book_entries": 9,
+    "supplemental_unique_entries": 72,
+    "fully_translated": 1000,
+    "needs_native_review": 1000,
+    "translation_fields_missing": 0
+  },
+  "loading_contract": "Load every file listed under packs. New content is added by registering another JSON pack in this manifest; image paths are relative to the pack root and must be precached by the service worker."
+}

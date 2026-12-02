@@ -1,0 +1,16 @@
+{
+  "name": "Duo V4 · Languages for the whole family",
+  "short_name": "Duo V4",
+  "description": "Offline picture dictionary and language practice for the whole family.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f4",
+  "theme_color": "#006c35",
+  "icons": [
+    {"src":"./icon-180.png","sizes":"180x180","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}

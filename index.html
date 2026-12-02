@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#006c35">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Duo V4">
+  <meta name="description" content="Offline picture dictionary and language practice for the whole family.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-180.png">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./v4-overrides.css">
+  <title>Duo V4 · Languages for the whole family</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-block">
+        <div class="brand">Duo <span>V4</span></div>
+        <div class="tagline" id="brandTagline">Languages for the whole family</div>
+      </div>
+      <div class="header-tools">
+        <div class="ui-language-picker" id="uiLanguagePicker" aria-label="Interface language">
+          <button type="button" data-ui-language="ru" title="Русский" aria-label="Русский">🇷🇺</button>
+          <button type="button" data-ui-language="en" title="English" aria-label="English">🇬🇧</button>
+          <button type="button" data-ui-language="tg" title="Тоҷикӣ" aria-label="Тоҷикӣ">🇹🇯</button>
+          <button type="button" data-ui-language="uz" title="O‘zbekcha" aria-label="O‘zbekcha">🇺🇿</button>
+          <button type="button" data-ui-language="arz" title="العربية المصرية" aria-label="العربية المصرية">🇪🇬</button>
+          <button type="button" data-ui-language="arb" title="العربية الفصحى" aria-label="العربية الفصحى">🇸🇦</button>
+        </div>
+        <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Toggle light/dark theme" title="Theme">☾</button>
+        <span class="offline-pill" id="connectionState"><i></i><span id="connectionLabel">Offline</span></span>
+        <button class="icon-button" id="audioRepeat" type="button" aria-label="Repeat pronunciation" title="Repeat pronunciation">🔊</button>
+      </div>
+    </header>
+
+    <section class="pair-panel" aria-label="Language pair and card settings">
+      <div class="panel-heading"><span data-ui="study">I am learning</span><span class="panel-caption" data-ui="shared">Used in every activity</span></div>
+      <div class="pair-selects">
+        <label><span data-ui="source">I listen to / see</span><select id="sourceLanguage"></select></label>
+        <span class="pair-arrow">→</span>
+        <label><span data-ui="target">I choose an answer</span><select id="targetLanguage"></select></label>
+      </div>
+      <div class="display-row">
+        <label class="display-select"><span data-ui="answerStyle">Answers on cards</span><select id="answerStyle">
+          <option value="translation">Translation</option><option value="picture">Pictures</option><option value="both">Translation + picture</option>
+        </select></label>
+        <label class="rate-control"><span><span data-ui="speechSpeed">Speech speed</span> <b id="rateLabel">0.70×</b></span><input id="speechRate" type="range" min="0.55" max="1.0" step="0.05" value="0.70"></label>
+      </div>
+      <div class="pair-note" id="pairNote"></div>
+      <div class="offline-cache-strip" id="offlineCacheStrip" aria-live="polite">
+        <span id="offlineCacheLabel">Offline copy · not saved yet</span>
+        <span class="offline-cache-track"><i id="offlineCacheBar"></i></span>
+      </div>
+    </section>
+
+    <main id="content" class="content" aria-live="polite"><div class="empty"><b>Loading…</b>Loading the vocabulary</div></main>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav" aria-label="App sections">
+    <button data-page="home"><span>⌂</span><small data-ui="home">Home</small></button>
+    <button data-page="quizSetup"><span>✦</span><small data-ui="quiz">Quiz</small></button>
+    <button data-page="dictSetup"><span>▣</span><small data-ui="quick">100 words</small></button>
+    <button data-page="matchSetup"><span>⇄</span><small data-ui="matching">Matching 5×5</small></button>
+    <button data-page="more"><span>•••</span><small data-ui="more">More</small></button>
+  </nav>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="welcome-overlay hide" id="welcomeOverlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+    <form class="welcome-card" id="welcomeForm">
+      <h2 id="welcomeTitle">What is your name?</h2>
+      <div class="welcome-language-picker" aria-label="Choose interface language">
+        <button type="button" data-ui-language="ru" aria-label="Русский">🇷🇺</button><button type="button" data-ui-language="en" aria-label="English">🇬🇧</button>
+        <button type="button" data-ui-language="tg" aria-label="Тоҷикӣ">🇹🇯</button><button type="button" data-ui-language="uz" aria-label="O‘zbekcha">🇺🇿</button>
+        <button type="button" data-ui-language="arz" aria-label="العربية المصرية">🇪🇬</button><button type="button" data-ui-language="arb" aria-label="العربية الفصحى">🇸🇦</button>
+      </div>
+      <p class="welcome-multilingual">Как вас зовут? · ما اسمك؟ · اسمك إيه؟ · Номи шумо чист? · Ismingiz nima?</p>
+      <p id="welcomeText">Your name is stored only on this device. It is not sent anywhere.</p>
+      <input id="userNameInput" maxlength="32" autocomplete="given-name" aria-label="Your name" required>
+      <button class="btn full" id="welcomeSubmit" type="submit">Save</button>
+    </form>
+  </div>
+
+  <script src="./locales.js"></script>
+  <script src="./content-loader.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1001 @@
+﻿id,english,egyptian_arabic,fusha,russian,tajik,uzbek,status,translation_source,reference_source,source_pdf_page
+dk-10-face,face,وش,وجه,лицо,рӯй,yuz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,10
+dk-10-eye,eye,عين,عين,глаз,чашм,ko'z,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,10
+dk-10-head,head,راس,رأس,голова,сар,bosh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,10
+dk-10-ear,ear,ودن,أذن,ухо,гӯш,quloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-mouth,mouth,بق,فم,рот,даҳон,og'iz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,10
+dk-10-hair,hair,شعر,شعر,волосы,мӯй,soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,10
+dk-10-neck,neck,رقبة,رقبة,шея,гардан,bo'yin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-nose,nose,مناخير,أنف,нос,бинӣ,burun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,10
+dk-10-teeth,teeth,سنان,أسنان,зубы,дандонҳо,tishlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-back,back,ضهر,ظهر,спина,пушт,orqa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-chest,chest,صدر,صدر,грудь,сина,ko'krak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-arm,arm,دراع,ذراع,рука,даст,qo'l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-thumb,thumb,إبهام,إبهام,большой палец,ангушти калон,bosh barmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-bottom,bottom,مؤخرة,أرداف,ягодицы,сурин,dumba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,10
+dk-10-fingers,fingers,صوابع,أصابع,пальцы,ангуштҳо,barmoqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-hands,hands,إيدين,يدان,руки,дастҳо,qo'llar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-leg,leg,رجل,ساق,нога,пой,oyoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,10
+dk-10-foot,foot,قدم,قدم,ступня,каф,oyoq panjasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,10
+dk-10-toes,toes,صوابع الرجل,أصابع القدم,пальцы ног,ангуштони пой,oyoq barmoqlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-hairbrush,hairbrush,فرشة شعر,فرشاة شعر,щётка для волос,хасуи мӯй,soch cho'tkasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-sunblock,sunblock,واقي شمس,واقي الشمس,солнцезащитный крем,креми офтобӣ,quyoshdan himoya kremi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-10-toothbrush,toothbrush,فرشة سنان,فرشاة أسنان,зубная щётка,чӯткаи дандон,tish cho'tkasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,10
+dk-10-soap,soap,صابون,صابون,мыло,собун,sovun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,10
+dk-10-shampoo,shampoo,شامبو,شامبو,шампунь,шампун,shampun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,10
+dk-11-walk,walk,يمشي,يمشي,ходить пешком,роҳ рафтан,yurmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,11
+dk-11-listen,listen,يسمع,يستمع,слушать,гӯш кардан,tinglamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-talk,talk,يتكلم,يتحدث,разговаривать,гап задан,gaplashmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,11
+dk-11-stand,stand,يقف,يقف,стоять,истодан,turmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-sit,sit,يقعد,يجلس,сидеть,нишастан,o'tirmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-dance,dance,يرقص,يرقص,танцевать,рақс кардан,raqsga tushmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,11
+dk-11-roll,roll,يتدحرج,يتدحرج,катиться,ғелидан,dumalamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-stretch,stretch,يتمطى,يتمدد,потягиваться,кашиш додан,cho'zilmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-jump,jump,ينط,يقفز,прыгать,ҷаҳидан,sakramoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-laugh,laugh,يضحك,يضحك,смеяться,хандидан,kulmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-clap,clap,يسقف,يصفق,хлопать,қарсак задан,qarsak chalmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-bend,bend,ينحني,ينحني,наклоняться,хам шудан,egilmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,11
+dk-11-stomp,stomp,يدوس برجله,يدوس بقوة,топать,пой кӯфтан,oyoq bilan depsinmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-wave,wave,يلوح بإيده,يلوّح بيده,махать рукой,даст ҷунбондан,qo'l silkitmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-balance,balance,يتوازن,يحافظ على توازنه,держать равновесие,мувозинат нигоҳ доштан,muvozanat saqlamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-touching,touching,يلمس,يلمس,трогать,ламс кардан,tegmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-seeing,seeing,يشوف,يرى,видеть,дидан,ko'rmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-hearing,hearing,يسمع,يسمع,слышать,шунидан,eshitmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-tasting,tasting,يتذوق,يتذوق,пробовать на вкус,чашидан,tatib ko'rmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-11-smelling,smelling,يشم,يشم,нюхать,бӯй кардан,hidlamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,11
+dk-12-granny,granny,جدة,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-grandmother,grandmother,جدة,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,12
+dk-12-gran,gran,جدة,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-nanny,nanny,تيتا,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-grandma,grandma,تيتا,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-nana,nana,تيتا,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-nan,nan,تيتا,جدة,бабушка,бибӣ,buvi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-pa,pa,بابا,أب,папа,падар,dada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-mommy,mommy,ماما,أم,мама,модар,oyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-daddy,daddy,بابا,أب,папа,падар,dada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-mother,mother,أم,أم,мать,модар,ona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,12
+dk-12-father,father,أب,أب,отец,падар,ota,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,12
+dk-12-mama,mama,ماما,أم,мама,модар,oyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-papa,papa,بابا,أب,папа,падар,dada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-ma,ma,ماما,أم,мама,модар,oyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-mom,mom,ماما,أم,мама,модар,oyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-pop,pop,بابا,أب,папа,падар,dada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,12
+dk-12-sister,sister,أخت,أخت,сестра,хоҳар,opa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,12
+dk-12-brother,brother,أخ,أخ,брат,бародар,aka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,12
+dk-13-pets,pets,حيوانات أليفة,حيوانات أليفة,домашние животные,ҳайвоноти хонагӣ,uy hayvonlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-grandad,grandad,جدو,جد,дедушка,бобо,bobo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-grandfather,grandfather,جد,جد,дедушка,бобо,bobo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,13
+dk-13-grandpop,grandpop,جدو,جد,дедушка,бобо,bobo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-grandpa,grandpa,جدو,جد,дедушка,бобо,bobo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-gramps,gramps,جدو,جد,дедушка,бобо,bobo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-friends,friends,أصحاب,أصدقاء,друзья,дӯстон,do'stlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-auntie,auntie,خالة أو عمة,خالة أو عمة,тётя,хола ё амма,xola yoki amma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-aunt,aunt,خالة أو عمة,خالة أو عمة,тётя,хола ё амма,xola yoki amma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,13
+dk-13-uncle,uncle,خال أو عم,خال أو عم,дядя,тағо ё амак,tog'a yoki amaki,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,13
+dk-13-twins,twins,توأم,توأمان,близнецы,дугоникҳо,egizaklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-son,son,ابن,ابن,сын,писар,o'g'il,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,13
+dk-13-daughter,daughter,بنت,ابنة,дочь,духтар,qiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-nephew,nephew,ابن الأخ أو الأخت,ابن الأخ أو الأخت,племянник,ҷиян,jiyan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-13-niece,niece,بنت الأخ أو الأخت,بنت الأخ أو الأخت,племянница,ҷиян,jiyan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,13
+dk-14-underpants,underpants,ملابس داخلية,ملابس داخلية,нижнее бельё,либоси таг,ichki kiyim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-tank-top,tank top,فانلة كت,قميص بلا أكمام,майка,майка,mayka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-tights,tights,كولون,جوارب طويلة,колготки,колготки,kolgotka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-jeans,jeans,جينز,بنطال جينز,джинсы,ҷинс,jinsi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-skirt,skirt,جيبة,تنورة,юбка,доман,yubka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,14
+dk-14-watch,watch,ساعة يد,ساعة يد,наручные часы,соати дастӣ,qo'l soati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,14
+dk-14-sun-hat,sun hat,كاب شمس,قبعة واقية من الشمس,панама,кулоҳи офтобӣ,quyoshdan saqlaydigan bosh kiyim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-sweater,sweater,بلوفر,كنزة,свитер,свитер,sviter,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,14
+dk-14-gloves,gloves,جوانتي,قفازات,перчатки,дастпӯшакҳо,qo'lqoplar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-boots,boots,بوت,جزمة طويلة,сапоги,мӯза,etik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-woolen-hat,woolen hat,طاقية صوف,قبعة صوفية,шерстяная шапка,кулоҳи пашмин,jun qalpoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-shoes,shoes,جزم,أحذية,обувь,пойафзол,oyoq kiyim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-14-snowflake,snowflake,ندفة تلج,ندفة ثلج,снежинка,барфдона,qor parchasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-15-button,button,زرار,زرّ,пуговица,тугма,tugma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-umbrella,umbrella,شمسية,مظلة,зонт,чатр,soyabon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-fleece,fleece,جاكيت فليس,سترة من الصوف الصناعي,флисовая куртка,куртаи флис,flis kurtka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-dress,dress,فستان,فستان,платье,либос,ko'ylak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-pants,pants,بنطلون,سروال,брюки,шим,shim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-pajama-top,pajama top,بلوزة بيجامة,قميص بيجامة,верх пижамы,куртаи пижама,pijama ko'ylagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-goggles,goggles,نضارة سباحة,نظارات سباحة,очки для плавания,айнаки шиноварӣ,suzish ko'zoynagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-swimming-shorts,swimming shorts,شورت سباحة,سروال سباحة قصير,плавательные шорты,шорти шиноварӣ,suzish shortigi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-pajama-bottoms,pajama bottoms,بنطلون بيجامة,سروال بيجامة,низ пижамы,шимҳои пижама,pijama shimlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-bag,bag,شنطة,حقيبة,сумка,сумка,sumka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,15
+dk-15-swimsuit,swimsuit,مايوه,ملابس سباحة,купальник,либоси шиноварӣ,cho'milish kiyimi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-necklace,necklace,سلسلة,قلادة,ожерелье,гарданбанд,marjon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-purse,purse,محفظة,محفظة نقود,кошелёк,ҳамён,hamyon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-bicycle-helmet,bicycle helmet,خوذة عجلة,خوذة دراجة,велосипедный шлем,хӯди велосипед,velosiped shlemi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-baseball-cap,baseball cap,كاب,قبعة بيسبول,бейсболка,кулоҳи бейсбол,beysbol kepkasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-belt,belt,حزام,حزام,ремень,камарбанд,belbog',draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-buckle,buckle,بَكلة,إبزيم,пряжка,чангаки камарбанд,kamar tokasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-zipper,zipper,سوستة,سحّاب,молния,занҷирак,zamok,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-backpack,backpack,شنطة ضهر,حقيبة ظهر,рюкзак,ҷузвдон,ryukzak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-hair-bow,hair bow,فيونكة شعر,ربطة شعر,бант для волос,банти мӯй,soch bantigi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-barrette,barrette,توكة شعر,مشبك شعر,заколка,қапчинаки мӯй,soch qisqichi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-dress-up-clothes,dress-up clothes,لبس تنكري,ملابس تنكرية,костюм для переодевания,либоси маскарадӣ,niqobli kiyim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-sandals,sandals,صندل,صندل,сандалии,сандалӣ,sandal,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-15-sunglasses,sunglasses,نضارة شمس,نظارات شمسية,солнцезащитные очки,айнаки офтобӣ,quyosh ko'zoynagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,15
+dk-16-grapes,grapes,عنب,عنب,виноград,ангур,uzum,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-pineapple,pineapple,أناناس,أناناس,ананас,ананас,ananas,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-apple,apple,تفاحة,تفاحة,яблоко,себ,olma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-lemon,lemon,ليمونة,ليمون,лимон,лимӯ,limon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-watermelon,watermelon,بطيخ,بطيخ,арбуз,тарбуз,tarvuz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-strawberries,strawberries,فراولة,فراولة,клубника,қулфинай,qulupnay,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-potatoes,potatoes,بطاطس,بطاطا,картофель,картошка,kartoshka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-green-beans,green beans,فاصوليا خضرا,فاصوليا خضراء,зелёная фасоль,лӯбиёи сабз,yashil loviya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-carrot,carrot,جزرة,جزرة,морковь,сабзӣ,sabzi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-cauliflower,cauliflower,قرنبيط,قرنبيط,цветная капуста,гулкарам,gulkaram,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-red-pepper,red pepper,فلفل أحمر,فلفل أحمر,красный перец,қаламфури сурх,qizil qalampir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-onions,onions,بصل,بصل,лук,пиёз,piyoz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-pumpkin,pumpkin,قرع,يقطين,тыква,каду,qovoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-peas,peas,بسلة,بازلاء,горох,нахӯд,no'xat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-cabbage,cabbage,كرنب,ملفوف,капуста,карам,karam,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-cupcakes,cupcakes,كب كيك,كعكات صغيرة,кексы,кексҳои хурд,kichik kekslar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-broccoli,broccoli,بروكلي,بروكلي,брокколи,брокколи,brokkoli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-cucumber,cucumber,خيار,خيار,огурец,бодиринг,bodring,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-tomato,tomato,طماطم,طماطم,помидор,помидор,pomidor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-pastries,pastries,معجنات,معجنات,выпечка,шириниҳои хамирӣ,pishiriqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-ice-cream,ice cream,آيس كريم,مثلجات,мороженое,яхмос,muzqaymoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-lettuce,lettuce,خس,خس,салат,каҳу,salat bargi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-16-celery,celery,كرفس,كرفس,сельдерей,карафс,selderey,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-17-cheese,cheese,جبنة,جبن,сыр,панир,pishloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-chicken,chicken,فراخ,دجاج,курица,мурғ,tovuq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-butter,butter,زبدة,زبدة,сливочное масло,равғани маска,sariyog',draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-sandwich,sandwich,ساندوتش,شطيرة,бутерброд,сэндвич,sendvich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-sausages,sausages,سجق,نقانق,сосиски,ҳасибчаҳо,kolbasalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-hamburger,hamburger,برجر,شطيرة هامبرغر,гамбургер,гамбургер,gamburger,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-rice,rice,رز,أرز,рис,биринҷ,guruch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-yogurt,yogurt,زبادي,لبن رائب,йогурт,ҷурғот,qatiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-cereal,cereal,حبوب إفطار,حبوب الإفطار,хлопья,ғалладона барои наҳорӣ,nonushta yormasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-bread,bread,عيش,خبز,хлеб,нон,non,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-omelet,omelet,أومليت,عجة,омлет,омлет,omlet,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-pizza,pizza,بيتزا,بيتزا,пицца,питса,pitsa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-honey,honey,عسل,عسل,мёд,асал,asal,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-noodles,noodles,نودلز,معكرونة طويلة,лапша,угро,ugra,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-flour,flour,دقيق,دقيق,мука,орд,un,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-pasta,pasta,مكرونة,معكرونة,макароны,макарон,makaron,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,17
+dk-17-oil,oil,زيت,زيت,масло,равған,moy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,17
+dk-17-tea,tea,شاي,شاي,чай,чой,choy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-sugar,sugar,سكر,سكر,сахар,шакар,shakar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,17
+dk-16-cookies,cookies,بسكويت,بسكويت,печенье,печенье,pechenye,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,16
+dk-17-nuts,nuts,مكسرات,مكسرات,орехи,чормағз,yong'oqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,17
+dk-17-milk,milk,لبن,حليب,молоко,шир,sut,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-coffee,coffee,قهوة,قهوة,кофе,қаҳва,qahva,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-spices,spices,بهارات,توابل,специи,ҳанут,ziravorlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,17
+dk-17-juice,juice,عصير,عصير,сок,шарбат,sharbat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-17-water,water,مياه,ماء,вода,об,suv,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,17
+dk-18-morning,morning,الصبح,الصباح,утро,субҳ,ertalab,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,18
+dk-18-hat,hat,قبعة,قبعة,шапка,кулоҳ,bosh kiyim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,18
+dk-18-breakfast-time,breakfast time,ميعاد الفطار,وقت الإفطار,время завтрака,вақти наҳорӣ,nonushta vaqti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-18-jacket,jacket,جاكيت,سترة,куртка,курта,kurtka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,18
+dk-18-toy-carrot,toy carrot,جزرة لعبة,جزرة لعبة,игрушечная морковь,сабзии бозича,o'yinchoq sabzi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-18-oatmeal,oatmeal,شوفان,عصيدة الشوفان,овсяная каша,кашаи ҷав,suli bo'tqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-18-banana,banana,موزة,موزة,банан,банан,banan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-18-scarf,scarf,كوفية,وشاح,шарф,гарданбанд,sharf,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-18-socks,socks,شراب,جوارب,носки,ҷӯробҳо,paypoqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,18
+dk-19-trains,trains,قطارات,قطارات,поезда,қатораҳо,poyezdlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-19-flag,flag,علم,علم,флаг,парчам,bayroq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-19-den,den,مخبأ,وكر,укрытие,паноҳгоҳ,in,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-19-cake,cake,كيكة,كعكة,торт,торт,tort,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,19
+dk-19-scooter,scooter,سكوتر,سكوتر,самокат,скутер,skuter,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-19-bath-time,bath time,ميعاد الحمام,وقت الاستحمام,время купания,вақти оббозӣ,cho'milish vaqti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-14-t-shirt,T-shirt,تيشيرت,قميص قصير الأكمام,футболка,футболка,futbolka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-19-bedtime-snuggle,bedtime snuggle,حضن قبل النوم,عناق قبل النوم,объятия перед сном,оғӯш пеш аз хоб,uxlashdan oldin quchoqlash,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-14-shorts,shorts,شورت,سروال قصير,шорты,шорт,shorti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,14
+dk-19-bath,bath,بانيو,حوض استحمام,ванна,ванна,vanna,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,19
+dk-14-sneakers,sneakers,كوتشي,حذاء رياضي,кроссовки,пойафзоли варзишӣ,krossovka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,14
+dk-19-pajamas,pajamas,بيجامة,بيجامة,пижама,пижама,pijama,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-19-slippers,slippers,شبشب,نعال,тапочки,пойафзоли хонагӣ,shippak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,19
+dk-20-curtain,curtain,ستارة,ستارة,занавеска,парда,parda,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-pillow,pillow,مخدة,وسادة,подушка,болишт,yostiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-alarm-clock,alarm clock,منبه,ساعة منبه,будильник,соати зангдор,budilnik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-lamp,lamp,لمبة,مصباح,лампа,чароғ,chiroq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-bed,bed,سرير,سرير,кровать,кат,karavot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-window,window,شباك,نافذة,окно,тиреза,deraza,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-mat,mat,دواسة,بساط,коврик,гилемча,gilamcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-bedside-table,bedside table,كومودينو,طاولة بجانب السرير,прикроватная тумбочка,мизи назди кат,karavot yonidagi tumba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-beanbag,beanbag,كرسي بين باج,كرسي كيس,кресло-мешок,курсии халтагӣ,yumshoq qop-kreslo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-floor,floor,أرضية,أرضية,пол,фарш,pol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-toys,toys,لعب,ألعاب,игрушки,бозичаҳо,o'yinchoqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-cabinets,cabinets,دواليب,خزائن,шкафчики,ҷевонҳо,shkaflar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-clock,clock,ساعة حائط,ساعة,настенные часы,соати деворӣ,devor soati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-phone,phone,تليفون,هاتف,телефон,телефон,telefon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-table,table,ترابيزة,طاولة,стол,мизи,stol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-chair,chair,كرسي,كرسي,стул,курсӣ,stul,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-washing-machine,washing machine,غسالة,غسالة ملابس,стиральная машина,мошини ҷомашӯӣ,kir yuvish mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,20
+dk-20-fridge,fridge,تلاجة,ثلاجة,холодильник,яхдон,muzlatkich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-20-stove,stove,بوتاجاز,موقد,плита,плита,plita,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-21-chimney,chimney,مدخنة,مدخنة,дымоход,дудбаро,mo'ri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-roof,roof,سقف,سطح,крыша,боми хона,tom,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-20-wardrobe,wardrobe,دولاب,خزانة ملابس,шкаф,ҷевони либос,kiyim shkafi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,20
+dk-21-mirror,mirror,مراية,مرآة,зеркало,оина,oyna,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-light,light,لمبة,مصباح,светильник,чароғ,chiroq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,21
+dk-21-towel,towel,فوطة,منشفة,полотенце,дастмол,sochiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-toilet-paper,toilet paper,ورق تواليت,ورق حمام,туалетная бумага,коғази ҳоҷатхона,hojatxona qog'ozi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-shower,shower,دش,دش,душ,душ,dush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-bathtub,bathtub,بانيو,حوض استحمام,ванна,ванна,vanna,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-toilet,toilet,تواليت,مرحاض,унитаз,ҳоҷатхона,hojatxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-door,door,باب,باب,дверь,дар,eshik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-picture,picture,صورة,لوحة,картина,расм,rasm,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-cushion,cushion,مخدة صغيرة,وسادة صغيرة,диванная подушка,болишти диван,divan yostig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-potted-plant,potted plant,زرعة في أصيص,نبات في أصيص,растение в горшке,растанӣ дар кӯза,gultuvakdagi o'simlik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-sofa,sofa,كنبة,أريكة,диван,диван,divan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,21
+dk-21-bookcase,bookcase,مكتبة,خزانة كتب,книжный шкаф,ҷевони китоб,kitob javoni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-side-table,side table,ترابيزة جانبية,طاولة جانبية,приставной столик,мизи паҳлӯӣ,yon stolcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-doormat,doormat,دواسة باب,ممسحة باب,коврик у двери,гилемчаи назди дар,eshik oldidagi gilamcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-21-steps,steps,درج,درجات,ступеньки,зинаҳо,zinapoyalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,21
+dk-22-firefighter-helmet,firefighter helmet,خوذة رجل الإطفاء,خوذة رجل الإطفاء,шлем пожарного,кулоҳи оташнишон,o't o'chiruvchi dubulg'asi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-tiara,tiara,تاج,تاج,диадема,тоҷ,tiara,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-kite,kite,طيارة ورق,طائرة ورقية,воздушный змей,бодбарак,varrak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-balloons,balloons,بالونات,بالونات,воздушные шары,пуфакҳо,sharlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-princess-costume,princess costume,فستان أميرة,زي أميرة,костюм принцессы,либоси малика,malika kiyimi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-tepee,tepee,خيمة تيبي,خيمة تيبي,вигвам,вигвам,teepee chodiri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-firefighter-costume,firefighter costume,زي رجل إطفاء,زي رجل إطفاء,костюм пожарного,либоси оташнишон,o't o'chiruvchi kiyimi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-doll,doll,عروسة,دمية,кукла,лӯхтак,qo'g'irchoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-toy-box,toy box,صندوق ألعاب,صندوق ألعاب,ящик для игрушек,қуттии бозичаҳо,o'yinchoq qutisi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-tambourine,tambourine,دف,دف,бубен,даф,doira,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-train-set,train set,قطار لعبة,مجموعة قطار لعبة,игрушечная железная дорога,маҷмӯи қатори бозича,o'yinchoq poyezd to'plami,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-dollhouse,dollhouse,بيت عرايس,بيت دمى,кукольный домик,хонаи лӯхтакҳо,qo'g'irchoq uyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-train-track,train track,سكة قطار لعبة,مسار قطار لعبة,железнодорожный путь для игрушечного поезда,роҳи қатори бозича,o'yinchoq poyezd yo'li,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-marbles,marbles,بلية,كرات زجاجية,стеклянные шарики,мармарчаҳо,shisha sharchalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-22-rocking-horse,rocking horse,حصان هزاز,حصان هزاز,лошадка-качалка,аспи ҷунбонак,tebranadigan ot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,22
+dk-23-drumstick,drumstick,عصاية طبلة,عصا الطبل,барабанная палочка,чӯбчаи табл,baraban cho'pi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-tea-set,tea set,طقم شاي,طقم شاي,чайный сервиз,маҷмӯи чой,choy to'plami,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-drum,drum,طبلة,طبل,барабан,табл,baraban,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-blocks,blocks,مكعبات,مكعبات بناء,кубики,кубикҳо,kubiklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-jigsaw-puzzle,jigsaw puzzle,بازل,أحجية الصور المقطعة,пазл,пазл,pazl,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-rubber-duck,rubber duck,بطة مطاط,بطة مطاطية,резиновая уточка,мурғобии резинӣ,rezina o'rdakcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,23
+dk-23-robot,robot,روبوت,روبوت,робот,робот,robot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-top,top,بلبل,لعبة دوارة,волчок,юла,pirpirak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,23
+dk-23-dinosaurs,dinosaurs,ديناصورات,ديناصورات,динозавры,динозаврҳо,dinozavrlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-modeling-clay,modeling clay,صلصال,صلصال,пластилин,пластилин,plastilin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-mallet,mallet,شاكوش خشب,مطرقة خشبية,киянка,гурзи чӯбӣ,yog'och bolg'a,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-xylophone,xylophone,إكسيليفون,إكسيليفون,ксилофон,ксилофон,ksilofon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-teddy-bear,teddy bear,دبدوب,دب محشو,плюшевый мишка,хирси бозича,o'yinchoq ayiqcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-trumpet,trumpet,بوق,بوق,труба,карнай,truba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-paper,paper,ورق,ورق,бумага,коғаз,qog'oz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,23
+dk-23-paintbrushes,paintbrushes,فرش ألوان,فرش رسم,кисти для рисования,мӯқаламҳои рассомӣ,mo'yqalamlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-books,books,كتب,كتب,книги,китобҳо,kitoblar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-pens,pens,أقلام,أقلام حبر,ручки,қаламҳо,ruchkalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-paints,paints,ألوان,ألوان للرسم,краски,рангҳо,bo'yoqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-pencils,pencils,أقلام رصاص,أقلام رصاص,карандаши,қаламҳои одӣ,qalamlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-play-music,play music,يعزف موسيقى,يعزف الموسيقى,играть музыку,мусиқӣ навохтан,musiqa chalmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-draw-pictures,draw pictures,يرسم صور,يرسم صورًا,рисовать картинки,расм кашидан,rasm chizmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-23-dress-up,dress up,يلبس لبس تنكري,يرتدي ملابس تنكرية,переодеваться в костюм,либоси идона пӯшидан,kiyim almashtirib o'ynamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,23
+dk-24-scale,scale,ميزان,ميزان,весы,тарозу,tarozi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-storage-jars,storage jars,برطمانات تخزين,أوعية تخزين,банки для хранения,зарфҳои нигоҳдорӣ,saqlash bankalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-rolling-pin,rolling pin,نشابة,نشابة,скалка,ғалтаки хамир,xamir yoygich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-faucet,faucet,حنفية,صنبور,кран,крани об,kran,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,24
+dk-24-vegetable-peeler,vegetable peeler,مقشرة خضار,مقشرة خضروات,овощечистка,пӯстканак,sabzavot archgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-kettle,kettle,غلاية,غلاية,чайник,чойник,choynak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-chopsticks,chopsticks,عيدان أكل,عيدان الطعام,палочки для еды,чӯбчаҳои хӯрокхӯрӣ,ovqat cho'plari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-fork,fork,شوكة,شوكة,вилка,чангак,sanchqi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-dishwashing-liquid,dishwashing liquid,سائل غسيل المواعين,سائل غسل الأطباق,средство для мытья посуды,моеъи зарфшӯӣ,idish yuvish suyuqligi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-plate,plate,طبق,طبق,тарелка,табақ,likopcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-sink,sink,حوض المطبخ,حوض المطبخ,кухонная раковина,ҷомашӯяки ошхона,oshxona rakovinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-knife,knife,سكينة,سكين,нож,корд,pichoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-spoon,spoon,معلقة,ملعقة,ложка,қошуқ,qoshiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-sponges,sponges,إسفنج,إسفنج,губки,исфанҷҳо,gubkalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-dish-towel,dish towel,فوطة مطبخ,منشفة مطبخ,кухонное полотенце,дастмоли ошхона,oshxona sochig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,24
+dk-24-cereal-bowl,cereal bowl,طبق حبوب الإفطار,وعاء حبوب الإفطار,миска для хлопьев,косаи ғалладонаи наҳорӣ,nonushta yormasi kosasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-colander,colander,مصفاة,مصفاة,дуршлаг,ҷумак,suzgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-mop,mop,مساحة,ممسحة,швабра,фаршшӯяк,pol artgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-cake-pan,cake pan,صينية كيك,قالب كعك,форма для выпечки,қолаби торт,tort qolipi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,24
+dk-24-sieve,sieve,منخل,منخل,сито,элак,elak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,24
+dk-25-glass,glass,كوباية,كوب زجاجي,стакан,истакон,stakan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,25
+dk-25-jug,jug,إبريق,إبريق,кувшин,кӯза,ko'za,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-wooden-spoon,wooden spoon,معلقة خشب,ملعقة خشبية,деревянная ложка,қошуқи чӯбӣ,yog'och qoshiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-whisk,whisk,مضرب,مضرب,венчик,кафкӯб,ko'pirtirgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-herbs,herbs,أعشاب,أعشاب,травы,гиёҳҳо,o'tlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-sharp-knife,sharp knife,سكينة حادة,سكين حاد,острый нож,корди тез,o'tkir pichoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-toaster,toaster,توستر,محمصة خبز,тостер,тостер,toster,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-chopping-board,chopping board,لوح تقطيع,لوح تقطيع,разделочная доска,тахтаи буридан,kesish taxtasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-mug,mug,مج,كوب,кружка,пиёла,krujka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-mixing-bowl,mixing bowl,بولة خلط,وعاء خلط,миска для смешивания,косаи омехтакунӣ,aralashtirish kosasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-frying-pan,frying pan,طاسة,مقلاة,сковорода,тобаи бирёнкунӣ,qovurish tovasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-grater,grater,مبشرة,مبشرة,тёрка,асбоби резакунӣ,qirg'ich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-pot,pot,حلة,قدر,кастрюля,дег,qozon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-25-cookie-cutters,cookie cutters,قوالب بسكويت,قوالب تقطيع البسكويت,формочки для печенья,қолабҳои кулчақанд,pechenye qoliplari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,25
+dk-26-parakeet,parakeet,عصفور بادجي,ببغاء صغير,волнистый попугай,тӯтии мавҷнок,to'tiqush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-birdcage,birdcage,قفص عصفور,قفص طيور,клетка для птиц,қафаси парранда,qush qafasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-goldfish,goldfish,سمكة دهبية,سمكة ذهبية,золотая рыбка,моҳии тиллоӣ,oltin baliq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-hamster-wheel,hamster wheel,عجلة هامستر,عجلة الهامستر,колесо для хомяка,чархи хомяк,xomyak g'ildiragi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-hamster,hamster,هامستر,هامستر,хомяк,хомяк,xomyak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-fish-tank,fish tank,حوض سمك,حوض أسماك,аквариум,аквариум,akvarium,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-collar,collar,طوق,طوق,ошейник,гарданбанд,bo'yinbog',draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-hamster-cage,hamster cage,قفص هامستر,قفص الهامستر,клетка для хомяка,қафаси хомяк,xomyak qafasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-pet-carrier,pet carrier,شنطة نقل حيوانات,حاملة الحيوانات الأليفة,переноска для животных,халтаи интиқоли ҳайвонот,hayvon tashish sumkasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-cat,cat,قطة,قطة,кошка,гурба,mushuk,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,26
+dk-26-dog,dog,كلب,كلب,собака,саг,it,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,26
+dk-26-hutch,hutch,قفص أرانب,قفص أرانب,клетка для кроликов,қафаси харгӯш,quyon qafasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-guinea-pig,guinea pig,خنزير غينيا,خنزير غينيا,морская свинка,хуки гвинея,dengiz cho'chqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-dog-bed,dog bed,سرير كلب,سرير للكلب,лежанка для собаки,ҷойгаҳи саг,it yotog'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-spinach-leaves,spinach leaves,ورق سبانخ,أوراق السبانخ,листья шпината,баргҳои исфаноҷ,ismaloq barglari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-dog-bowl,dog bowl,طبق كلب,وعاء طعام للكلب,миска для собаки,косаи саг,it kosasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-toy-bone,toy bone,عظمة لعبة,عظمة لعبة,игрушечная косточка,устухони бозича,o'yinchoq suyak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-toy-mouse,toy mouse,فأر لعبة,فأر لعبة,игрушечная мышь,муши бозича,o'yinchoq sichqon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-26-lead,lead,مقود,مقود كلب,поводок,банд,it bog'ichi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,26
+dk-26-kitten,kitten,قطة صغيرة,هريرة,котёнок,гурбачаи хурд,mushukcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,26
+dk-26-cat-bowl,cat bowl,طبق قطة,وعاء طعام للقطة,миска для кошки,косаи гурба,mushuk kosasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,26
+dk-27-sleepy-cat,sleepy cat,قطة نعسانة,قطة ناعسة,сонная кошка,гурбаи хоболуд,uyqusi kelgan mushuk,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-27-rabbit-hutch,rabbit hutch,قفص أرانب,قفص للأرانب,клетка для кроликов,қафаси харгӯшҳо,quyonlar qafasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-27-rabbit,rabbit,أرنب,أرنب,кролик,харгӯш,quyon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-27-sandcastles,sandcastles,قلاع رمل,قلاع رملية,песочные замки,қасрҳои регӣ,qum qal'alari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-26-puppy,puppy,جرو,جرو,щенок,сагбача,kuchukcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,26
+dk-27-bucket,bucket,جردل,دلو,ведро,сатил,chelak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,27
+dk-27-sandbox,sandbox,صندوق رمل,صندوق رمل,песочница,қуттии рег,qumloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-27-ball,ball,كورة,كرة,мяч,тӯб,to'p,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-27-friendly-pup,friendly pup,جرو ودود,جرو ودود,дружелюбный щенок,сагбачаи дӯстона,do'stona kuchukcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,27
+dk-28-shed,shed,كوخ حديقة,كوخ حديقة,садовый сарай,анборчаи боғ,bog' omborchasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-branch,branch,فرع شجرة,غصن,ветка,шоха,shox,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-snail,snail,حلزون,حلزون,улитка,лесак,shilliqqurt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-birdhouse,birdhouse,بيت عصفور,بيت طيور,скворечник,лонаи парранда,qush uyasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-bird,bird,عصفور,طائر,птица,парранда,qush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-bush,bush,شجيرة,شجيرة,куст,бутта,buta,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-hose,hose,خرطوم مياه,خرطوم,шланг,шланг,shlang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-tree-trunk,tree trunk,جذع شجرة,جذع شجرة,ствол дерева,танаи дарахт,daraxt tanasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-wheelbarrow,wheelbarrow,عربية يد,عربة يدوية,тачка,аробачаи дастӣ,qo'l arava,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-petal,petal,بتلة,بتلة,лепесток,гулбарг,gulbarg,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-ladybug,ladybug,دعسوقة,دعسوقة,божья коровка,гунгуски сурх,xonqizi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-lawn-mower,lawn mower,جزازة عشب,آلة جز العشب,газонокосилка,алафдарав,maysa o'rgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-leaf,leaf,ورقة شجر,ورقة,лист,барг,barg,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-roses,roses,ورد,ورود,розы,садбаргҳо,atirgullar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-trowel,trowel,مجرفة صغيرة,مجرفة صغيرة,садовый совок,белча,kichik belkurak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-gardening-gloves,gardening gloves,جوانتي جنينة,قفازات البستنة,садовые перчатки,дастпӯшакҳои боғдорӣ,bog'dorchilik qo'lqoplari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-fly,fly,ذبابة,ذبابة,муха,пашша,pashsha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-bulbs,bulbs,بصيلات,بصيلات,луковицы,пиёзакҳо,piyozboshlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-28-rosebud,rosebud,برعم وردة,برعم وردة,бутон розы,ғунчаи садбарг,atirgul g'unchasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-29-daffodils,daffodils,نرجس,أزهار النرجس,нарциссы,наргисҳо,za'faron gullari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-blossom,blossom,زهر,أزهار,цветение,шукуфа,gullash,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-bark,bark,لحاء الشجرة,لحاء الشجر,кора дерева,пӯсти дарахт,daraxt po'stlog'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-plant-pot,plant pot,أصيص زرع,أصيص نبات,цветочный горшок,кӯзаи гул,gul tuvagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-woodlouse,woodlouse,قمل الخشب,قمل الخشب,мокрица,шапалаки чӯбӣ,yog'och biti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-string,string,خيط,خيط,верёвка,ресмон,ip,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-28-broom,broom,مقشة,مكنسة,метла,ҷорӯб,supurgi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-29-canes,canes,عصي زراعة,عصي لدعم النباتات,опоры для растений,такягоҳҳои растанӣ,o'simlik tayanch tayoqlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-28-lawn,lawn,نجيلة,عشب الحديقة,газон,майсазор,maysazor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,28
+dk-29-flower,flower,زهرة,زهرة,цветок,гул,gul,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,29
+dk-29-shovel,shovel,جاروف,مجرفة,лопата,бел,belkurak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-stem,stem,ساق النبات,ساق,стебель,поя,poya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,29
+dk-29-garden-fork,garden fork,شوكة زراعة,شوكة بستنة,садовые вилы,чангаки боғдорӣ,bog' vilkasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-roots,roots,جذور,جذور,корни,решаҳо,ildizlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-worm,worm,دودة,دودة,червь,кирм,chuvalchang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-fern,fern,سرخس,سرخس,папоротник,собис,qirqquloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-slug,slug,بزاقة,بزاقة,слизень,лесак,shilliqqurt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-sunflower-seeds,sunflower seeds,لب دوار الشمس,بذور عباد الشمس,семечки подсолнечника,тухми офтобпараст,kungaboqar urug'lari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-29-ants,ants,نمل,نمل,муравьи,мӯрчагон,chumolilar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,29
+dk-30-adult,adult,بالغ,بالغ,взрослый,калонсол,katta yoshli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-adolescent,adolescent,مراهق,مراهق,подросток,наврас,o'smir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-kid,kid,طفل,طفل,ребёнок,кӯдак,bola,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-child,child,طفل,طفل,ребёнок,кӯдак,bola,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,30
+dk-30-baby,baby,بيبي,رضيع,младенец,навзод,chaqaloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-toddler,toddler,طفل صغير,طفل يحبو,"малыш, который учится ходить",кӯдаки навқадам,endi yura boshlagan bola,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-boy,boy,ولد,صبي,мальчик,писар,o'g'il bola,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-girl,girl,بنت,فتاة,девочка,духтар,qiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,30
+dk-30-teenager,teenager,مراهق,مراهق,подросток,наврас,o'smir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-man,man,راجل,رجل,мужчина,мард,erkak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,30
+dk-30-woman,woman,ست,امرأة,женщина,зан,ayol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,30
+dk-30-old-person,old person,شخص كبير في السن,شخص مسن,пожилой человек,пири солхӯрда,keksa odam,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-dark-brown,dark brown,بني غامق,بني داكن,тёмно-коричневый,қаҳваранги тира,to'q jigarrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-fair,fair,أشقر فاتح,أشقر فاتح,светлые волосы,мӯйи зард,och rang soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-auburn,auburn,كستنائي محمر,كستنائي محمر,каштановый с рыжим оттенком,қаҳваранги сурхтоб,qizg'ish kashtan rang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-light-brown,light brown,بني فاتح,بني فاتح,светло-коричневый,қаҳваранги равшан,och jigarrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-gone,gone,الشعر راح,الشعر اختفى,волосы исчезли,мӯйҳо гум шуданд,sochlar yo'qolgan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-blond,blond,أشقر,أشقر,блондин,малла,sariq sochli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-bald,bald,أصلع,أصلع,лысый,кал,kal,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-short,short,قصير,قصير,короткие волосы,мӯйи кӯтоҳ,kalta soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-curly,curly,كيرلي,مجعد,кудрявые волосы,мӯйи ҷингила,jingalak soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-long,long,طويل,طويل,длинные волосы,мӯйи дароз,uzun soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,30
+dk-30-straight,straight,ناعم,مستقيم,прямые волосы,мӯйи рост,tekis soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-spiky,spiky,واقف,شائك,ёжик,мӯйи хӯрдошта,tik turadigan soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-30-wavy,wavy,ويفي,مموج,волнистые волосы,мӯйи мавҷдор,to'lqinli soch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,30
+dk-31-worried,worried,قلقان,قلق,взволнованный,хавотир,xavotirli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-confident,confident,واثق من نفسه,واثق,уверенный в себе,ба худ боварӣ дошта,o'ziga ishongan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-scared,scared,خايف,خائف,испуганный,тарсида,qo'rqqan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-calm,calm,هادي,هادئ,спокойный,ором,tinch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-helpful,helpful,بيساعد غيره,متعاون,отзывчивый,ёрдамрасон,yordam beradigan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-graceful,graceful,رشيق,رشيق,грациозный,зебоҳаракат,nazokatli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-clumsy,clumsy,غشيم,أخرق,неуклюжий,бемаҳорат,beso'naqay,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-happy,happy,فرحان,سعيد,счастливый,хушҳол,xursand,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-polite,polite,مؤدب,مهذب,вежливый,боадаб,odobli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-naughty,naughty,شقي,مشاغب,непослушный,шӯх,sho'x,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-quiet,quiet,هادي,هادئ,тихий,ором,tinch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-sad,sad,زعلان,حزين,грустный,ғамгин,xafa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-greedy,greedy,طماع,جشع,жадный,чашмгурусна,ochko'z,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-kind,kind,طيب,طيب,добрый,меҳрубон,mehribon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-hungry,hungry,جعان,جائع,голодный,гурусна,och,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-noisy,noisy,دوشجي,صاخب,шумный,пурғавғо,shovqinli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-asleep,asleep,نايم,نائم,спящий,хоб,uxlayotgan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-awake,awake,صاحي,مستيقظ,бодрствующий,бедор,uyg'oq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-confused,confused,محتار,مرتبك,растерянный,саргум,gangib qolgan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-grumpy,grumpy,متنكد,عابس,ворчливый,қаҳрӣ,qovoq solgan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-funny,funny,مضحك,مضحك,смешной,хандаовар,kulgili,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,31
+dk-31-smart,smart,ذكي,ذكي,умный,доно,aqlli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-31-strong,strong,قوي,قوي,сильный,қавӣ,kuchli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,31
+dk-32-birds,birds,طيور,طيور,птицы,паррандаҳо,qushlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-mountain-bikers,mountain bikers,راكبو دراجات جبلية,راكبو دراجات جبلية,горные велосипедисты,велосипедронони кӯҳӣ,tog' velosipedchilari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-hikers,hikers,متنزهون,متنزهون,пешие туристы,сайёҳони пиёда,piyoda sayyohlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-trail,trail,درب,مسار,тропа,роҳпаймоӣ,so'qmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-gate,gate,بوابة,بوابة,ворота,дарвоза,darvoza,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,32
+dk-32-hedge,hedge,سياج شجري,سياج نباتي,живая изгородь,панҷараи буттаӣ,butali to'siq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-tent,tent,خيمة,خيمة,палатка,хайма,chodir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,32
+dk-32-fox,fox,ثعلب,ثعلب,лиса,рӯбоҳ,tulki,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,32
+dk-32-camper,camper,مخيّم,مخيّم,турист с палаткой,сайёҳи хаймадор,chodirda dam oluvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-burrow,burrow,جحر,جحر,нора,лона,in,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-sticks,sticks,عيدان,أغصان صغيرة,палки,чӯбчаҳо,tayoqchalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-flowers,flowers,زهور,أزهار,цветы,гулҳо,gullar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-bee,bee,نحلة,نحلة,пчела,занбӯр,asalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-dragonfly,dragonfly,يعسوب,يعسوب,стрекоза,сӯзанак,ninachi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-bud,bud,برعم,برعم,почка,ғунча,kurtak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-wild-mushroom,wild mushroom,عيش غراب بري,فطر بري,лесной гриб,занбӯруғи ваҳшӣ,yovvoyi qo'ziqorin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-pine-cone,pine cone,كوز صنوبر,مخروط صنوبر,сосновая шишка,ғӯзаи санавбар,qarag'ay qubbasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-horse-chestnuts,horse chestnuts,كستناء الحصان,ثمار الكستناء,плоды конского каштана,меваи шоҳбулут,ot kashtani mevalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-32-tadpole,tadpole,شرغوف,شرغوف,головастик,гурбачаи қурбоққа,itbaliq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,32
+dk-33-cloud,cloud,سحابة,سحابة,облако,абр,bulut,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-sky,sky,سما,سماء,небо,осмон,osmon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,33
+dk-33-mountain,mountain,جبل,جبل,гора,кӯҳ,tog',draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,33
+dk-33-climber,climber,متسلق,متسلق,альпинист,кӯҳнавард,alpinist,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-hill,hill,تل,تل,холм,теппа,tepalik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-waterfall,waterfall,شلال,شلال,водопад,шаршара,sharshara,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-trees,trees,شجر,أشجار,деревья,дарахтон,daraxtlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-nest,nest,عش,عش,гнездо,лона,uya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-hare,hare,أرنب بري,أرنب بري,заяц,харгӯш,quyon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-stream,stream,جدول مياه,جدول,ручей,ҷӯй,soy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-river,river,نهر,نهر,река,дарё,daryo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,33
+dk-33-squirrel,squirrel,سنجاب,سنجاب,белка,санҷоб,olmaxon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-wasp,wasp,دبور,دبور,оса,дӯлона,ari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,33
+dk-33-grass,grass,نجيلة,عشب,трава,алаф,o't,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,33
+dk-33-chrysalis,chrysalis,شرنقة,شرنقة,куколка бабочки,пиллаи шапалак,kapalak g'umbagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-butterfly,butterfly,فراشة,فراشة,бабочка,шабпарак,kapalak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-caterpillar,caterpillar,يسروع,يرقة,гусеница,кирми шапалак,kapalak qurti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-acorn,acorn,بلوط,ثمرة بلوط,жёлудь,меваи булут,eman yong'og'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-33-froglet,froglet,ضفدع صغير,ضفدع صغير,маленькая лягушка,қурбоққачаи хурд,kichik qurbaqa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,33
+dk-34-fountain,fountain,نافورة,نافورة,фонтан,фаввора,favvora,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-movie-theater,movie theater,سينما,دار سينما,кинотеатр,кинотеатр,kinoteatr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-takeout-restaurant,takeout restaurant,مطعم سفري,مطعم للوجبات الجاهزة,ресторан с едой навынос,тарабхонаи таомбар,olib ketiladigan taom restorani,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-mall,mall,مول,مركز تجاري,торговый центр,маркази савдо,savdo markazi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-theater,theater,مسرح,مسرح,театр,театр,teatr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,34
+dk-34-shoppers,shoppers,متسوقون,متسوقون,покупатели,харидорон,xaridorlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-market,market,سوق,سوق,рынок,бозор,bozor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,34
+dk-34-synagogue,synagogue,كنيس,كنيس,синагога,каниса,sinagoga,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-construction-site,construction site,موقع بناء,موقع بناء,строительная площадка,майдони сохтмон,qurilish maydoni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-bank,bank,بنك,بنك,банк,бонк,bank,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-office,office,مكتب,مكتب,офис,идора,idora,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-police-station,police station,قسم شرطة,مركز شرطة,полицейский участок,шуъбаи полис,politsiya bo'limi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,34
+dk-34-hospital,hospital,مستشفى,مستشفى,больница,беморхона,shifoxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-restaurant,restaurant,مطعم,مطعم,ресторан,тарабхона,restoran,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-museum,museum,متحف,متحف,музей,осорхона,muzey,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-grocery-store,grocery store,سوبر ماركت,متجر بقالة,продуктовый магазин,мағозаи хӯрокворӣ,oziq-ovqat do'koni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-butcher,butcher,محل جزارة,محل جزارة,мясная лавка,дӯкони гӯштфурӯшӣ,go'sht do'koni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,34
+dk-34-road,road,طريق,طريق,дорога,роҳ,yo'l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-34-taxi,taxi,تاكسي,سيارة أجرة,такси,таксӣ,taksi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,34
+dk-34-bench,bench,دكة,مقعد,скамейка,нишастгоҳ,skameyka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-35-airport,airport,مطار,مطار,аэропорт,фурудгоҳ,aeroport,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,35
+dk-35-runway,runway,مدرج طائرات,مدرج,взлётно-посадочная полоса,хати парвозу нишаст,uchish-qo'nish yo'lagi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,35
+dk-35-parking-lot,parking lot,موقف سيارات,موقف سيارات,парковка,истгоҳи мошинҳо,avtoturargoh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-temple,temple,معبد,معبد,храм,маъбад,ibodatxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,35
+dk-35-supermarket,supermarket,سوبر ماركت,سوبر ماركت,супермаркет,супермаркет,supermarket,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-library,library,مكتبة,مكتبة,библиотека,китобхона,kutubxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,35
+dk-34-bakery,bakery,مخبز,مخبز,пекарня,нонвойхона,nonvoyxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,34
+dk-35-swing,swing,مرجيحة,أرجوحة,качели,арғунчак,arg'imchoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,35
+dk-35-bouncy-castle,bouncy castle,نطاطة,قلعة هوائية,надувной батут-замок,қалъаи бодӣ,shishiriladigan qal'a,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-slide,slide,زحليقة,زلاقة,горка,лағжонак,sirpanchiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-train-station,train station,محطة قطار,محطة قطار,железнодорожная станция,истгоҳи роҳи оҳан,temiryo'l bekati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-park,park,جنينة,حديقة,парк,боғ,bog',draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-town-hall,town hall,مبنى البلدية,مبنى البلدية,мэрия,бинои шаҳрдорӣ,hokimiyat binosi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-statue,statue,تمثال,تمثال,статуя,пайкара,haykal,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-church,church,كنيسة,كنيسة,церковь,калисо,cherkov,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,35
+dk-35-skyscraper,skyscraper,ناطحة سحاب,ناطحة سحاب,небоскрёб,бинои осмонбӯс,osmono'par bino,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-mosque,mosque,جامع,مسجد,мечеть,масҷид,masjid,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,35
+dk-35-school,school,مدرسة,مدرسة,школа,мактаб,maktab,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,35
+dk-35-bridge,bridge,كوبري,جسر,мост,кӯпрук,ko'prik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,35
+dk-35-apartments,apartments,شقق,شقق,квартиры,хонаҳои истиқоматӣ,xonadonlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-toy-store,toy store,محل ألعاب,متجر ألعاب,магазин игрушек,мағозаи бозичаҳо,o'yinchoq do'koni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-optician,optician,محل نظارات,متجر نظارات,оптика,мағозаи айнак,ko'zoynak do'koni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-candy-store,candy store,محل حلويات,متجر حلويات,кондитерская,дӯкони шириниҳо,shirinliklar do'koni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-houses,houses,بيوت,منازل,дома,хонаҳо,uylar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-sidewalk,sidewalk,رصيف,رصيف,тротуар,пиёдароҳ,trotuar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-35-bus-stop,bus stop,موقف أتوبيس,موقف حافلات,автобусная остановка,истгоҳи автобус,avtobus bekati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,35
+dk-38-crow,crow,غراب,غراب,ворона,зоғ,qarg'a,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-fence,fence,سياج,سياج,забор,панҷара,to'siq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-soil,soil,تربة,تربة,почва,хок,tuproq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-sheep,sheep,خروف,خروف,овца,гӯсфанд,qo'y,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-lambs,lambs,خراف صغيرة,حملان,ягнята,барраҳо,qo'zilar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-barn,barn,حظيرة,حظيرة,амбар,анбор,molxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-fields,fields,حقول,حقول,поля,майдонҳо,dalalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-sheepdog,sheepdog,كلب رعي,كلب رعي,овчарка,саги чӯпон,cho'pon iti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-turkey,turkey,ديك رومي,ديك رومي,индейка,мурғи марҷон,kurka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-turkey-chick,turkey chick,كتكوت ديك رومي,فرخ ديك رومي,индюшонок,чӯҷаи мурғи марҷон,kurka jo'jasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-owlet,owlet,بومة صغيرة,فرخ بومة,совёнок,бумча,boyqush bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-barn-owl,barn owl,بومة بيضاء,بومة الحظيرة,сипуха,буми анбор,ombor boyqushi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-chicken-coop,chicken coop,قن فراخ,حظيرة دجاج,курятник,мурғхона,tovuqxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-stable,stable,إسطبل,إسطبل,конюшня,оғил,otxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-chicks,chicks,كتاكيت,كتاكيت,цыплята,чӯҷаҳо,jo'jalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-hen,hen,فرخة,دجاجة,курица,мурғ,tovuq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-peacock,peacock,طاووس,طاووس,павлин,товус,tovus,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-horse,horse,حصان,حصان,лошадь,асп,ot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,38
+dk-38-donkey,donkey,حمار,حمار,осёл,хар,eshak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-rooster,rooster,ديك,ديك,петух,хурӯс,xo'roz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,38
+dk-38-foal,foal,مهر صغير,مهر,жеребёнок,той,toychoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-hay,hay,دريس,تبن,сено,хошок,pichan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-38-wild-rabbits,wild rabbits,أرانب برية,أرانب برية,дикие кролики,харгӯшҳои ваҳшӣ,yovvoyi quyonlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,38
+dk-39-calves,calves,عجول,عجول,телята,гӯсолаҳо,buzoqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-cows,cows,بقر,أبقار,коровы,говҳо,sigirlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-38-farmer,farmer,فلاح,مزارع,фермер,деҳқон,dehqon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,38
+dk-39-rice-plants,rice plants,نباتات الأرز,نباتات الأرز,рисовые растения,ниҳолҳои шолӣ,sholi o'simliklari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-olives,olives,زيتون,زيتون,оливки,зайтун,zaytun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-hay-bales,hay bales,بالات دريس,حزم تبن,тюки сена,бандҳои хошок,pichan bog'lamlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-combine-harvester,combine harvester,حصادة,آلة حصاد,комбайн,комбайн,kombayn,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-wheat,wheat,قمح,قمح,пшеница,гандум,bug'doy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-corn,corn,ذرة,ذرة,кукуруза,ҷуворимакка,makkajo'xori,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-pigsty,pigsty,زريبة خنازير,حظيرة خنازير,свинарник,хукхона,cho'chqaxona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-mud,mud,طين,وحل,грязь,лой,loy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-goats,goats,ماعز,ماعز,козы,бузҳо,echkilar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-pigs,pigs,خنازير,خنازير,свиньи,хукҳо,cho'chqalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-piglets,piglets,خنازير صغيرة,خنانيص,поросята,хукбачаҳо,cho'chqa bolalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-kids,kids,جديان,جديان,козлята,бузғолаҳо,uloqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-pears,pears,كمثرى,كمثرى,груши,нокҳо,noklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-apples,apples,تفاح,تفاح,яблоки,себҳо,olmalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-goose,goose,إوزة,إوزة,гусь,ғоз,g'oz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-ducks,ducks,بط,بط,утки,мурғобиҳо,o'rdaklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-coffee-beans,coffee beans,بن,حبوب القهوة,кофейные зёрна,донаҳои қаҳва,qahva donalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-tea-plants,tea plants,نباتات الشاي,نباتات الشاي,чайные растения,растаниҳои чой,choy o'simliklari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-gosling,gosling,فرخ إوز,فرخ الإوز,гусёнок,ғозча,g'oz bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-ducklings,ducklings,بط صغير,فراخ البط,утята,мурғобиҳои хурд,o'rdakchalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-bees,bees,نحل,نحل,пчёлы,занбӯрҳо,asalarilar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-blackbird,blackbird,شحرور,شحرور,чёрный дрозд,сиёҳғӯра,qorayaloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-pineapples,pineapples,أناناس,أناناس,ананасы,ананасҳо,ananaslar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-39-bananas,bananas,موز,موز,бананы,бананҳо,bananlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,39
+dk-39-beehive,beehive,خلية نحل,خلية نحل,улей,қуттии занбӯр,asalari uyasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,39
+dk-40-seagull,seagull,نورِس,نورس,чайка,моҳихӯрак,chayka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-giraffe,giraffe,زرافة,زرافة,жираф,заррофа,jirafa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-chimpanzee,chimpanzee,شمبانزي,شمبانزي,шимпанзе,шимпанзе,shimpanze,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-deer,deer,غزال,أيل,олень,оҳу,kiyik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-lion-cubs,lion cubs,أشبال أسد,أشبال الأسود,львята,шербачаҳо,arslon bolalari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-rhinoceros,rhinoceros,وحيد القرن,وحيد القرن,носорог,каркадан,karkidon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-elephant,elephant,فيل,فيل,слон,фил,fil,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,40
+dk-40-jaguar,jaguar,جاغوار,يغور,ягуар,ягуар,yaguar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-kiwi,kiwi,طائر كيوي,طائر الكيوي,птица киви,парандаи киви,kivi qushi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-elephant-calf,elephant calf,فيل صغير,صغير الفيل,слонёнок,филбача,fil bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-tortoise,tortoise,سلحفاة برية,سلحفاة برية,сухопутная черепаха,сангпушти хушкӣ,quruqlik toshbaqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-zebra,zebra,حمار وحشي,حمار وحشي,зебра,зебра,zebra,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-panda-cub,panda cub,دب باندا صغير,شبل باندا,медвежонок панды,пандабача,panda bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-hippopotamus,hippopotamus,فرس النهر,فرس النهر,бегемот,бегемот,begemot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-zebra-foal,zebra foal,مهر حمار وحشي,مهر الحمار الوحشي,жеребёнок зебры,тойи зебра,zebra bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,40
+dk-40-mouse,mouse,فأر,فأر,мышь,муш,sichqon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,40
+dk-41-snake,snake,تعبان,ثعبان,змея,мор,ilon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,41
+dk-41-bat,bat,خفاش,خفاش,летучая мышь,кӯршапарак,ko'rshapalak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,41
+dk-41-eagle,eagle,نسر,نسر,орёл,уқоб,burgut,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-monkey,monkey,قرد,قرد,обезьяна,маймун,maymun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-koala,koala,كوالا,كوالا,коала,коала,koala,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-moth,moth,عثة,عثة,моль,куя,kuya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-cheetah,cheetah,فهد,فهد,гепард,паланг,gepard,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-gorilla,gorilla,غوريلا,غوريلا,горилла,горилла,gorilla,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-bear-cub,bear cub,دب صغير,شبل دب,медвежонок,хирсбача,ayiq bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-lizard,lizard,سحلية,سحلية,ящерица,калтакалос,kaltakesak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-spider,spider,عنكبوت,عنكبوت,паук,тортанак,o'rgimchak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-40-lion,lion,أسد,أسد,лев,шер,sher,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,40
+dk-41-bear,bear,دب,دب,медведь,хирс,ayiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-tiger,tiger,نمر,نمر,тигр,паланг,yo'lbars,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-joey,joey,صغير الكنغر,صغير الكنغر,детёныш кенгуру,бача кенгуру,kenguru bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-ostrich,ostrich,نعامة,نعامة,страус,шутурмурғ,tuyaqush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-kangaroo,kangaroo,كنغر,كنغر,кенгуру,кенгуру,kenguru,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-flamingo,flamingo,فلامنجو,نحام,фламинго,фламинго,flamingo,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-tiger-cub,tiger cub,شبل نمر,شبل نمر,тигрёнок,палангбача,yo'lbars bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-wolf,wolf,ذئب,ذئب,волк,гург,bo'ri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-leopard,leopard,نمر مرقط,نمر مرقط,леопард,паланг,qoplon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-cricket,cricket,صرصور الليل,جدجد,сверчок,чирчирак,chirildoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-41-beetle,beetle,خنفساء,خنفساء,жук,гамбуск,qo'ng'iz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,41
+dk-42-frog,frog,ضفدع,ضفدع,лягушка,қурбоққа,qurbaqa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-otter,otter,قضاعة,قضاعة,выдра,қунди обӣ,suvsar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-water-vole,water vole,فأر الماء,فأر الماء,водяная полёвка,муши обӣ,suv kalamushi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-beaver,beaver,قندس,قندس,бобр,қундуз,qunduz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-mallard-ducks,mallard ducks,بط بري,بط مالارد,кряквы,мурғобиҳои маллард,yovvoyi o'rdaklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-pond-snail,pond snail,حلزون البركة,حلزون البركة,прудовик,лесаки ҳавз,hovuz shillig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-mackerel,mackerel,ماكريل,إسقمري,скумбрия,моҳии скумбрия,skumbriya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-sea-turtle,sea turtle,سلحفاة بحرية,سلحفاة بحرية,морская черепаха,сангпушти баҳрӣ,dengiz toshbaqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-cod,cod,سمك القد,سمك القد,треска,моҳии треска,treska,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-box-jellyfish,box jellyfish,قنديل بحر مكعب,قنديل البحر الصندوقي,кубомедуза,медузаи қуттӣ,quti meduzasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-tropical-fish,tropical fish,سمك استوائي,أسماك استوائية,тропические рыбы,моҳии тропикӣ,tropik baliqlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-stingray,stingray,شفنين,شفنين,скат,моҳии нешдор,skat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-sea-snake,sea snake,ثعبان بحري,ثعبان البحر,морская змея,мори баҳрӣ,dengiz iloni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-seahorse,seahorse,فرس البحر,فرس البحر,морской конёк,аспакмоҳӣ,dengiz oti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-octopus,octopus,أخطبوط,أخطبوط,осьминог,ҳаштпо,sakkizoyoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-sunstar,sunstar,نجم بحر شمسي,نجم البحر الشمسي,солнечная звезда,ситораи офтобии баҳр,quyosh dengiz yulduzi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-starfish,starfish,نجم بحر,نجم البحر,морская звезда,ситораи баҳрӣ,dengiz yulduzi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-lobster,lobster,استاكوزا,كركند,омар,харчанг,omar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-42-sea-snail,sea snail,حلزون بحري,حلزون بحري,морская улитка,лесаки баҳрӣ,dengiz shillig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,42
+dk-43-newt,newt,سمندل مائي,سمندل مائي,тритон,тритон,triton,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-alligator,alligator,تمساح أمريكي,تمساح أمريكي,аллигатор,аллигатор,alligator,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-crocodile,crocodile,تمساح,تمساح,крокодил,тимсоҳ,timsoh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-adult-trout,adult trout,سمك سلمون مرقط بالغ,سمك تراوت بالغ,взрослая форель,гулмоҳии калон,voyaga yetgan forel,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-fry,fry,زريعة سمك,صغار السمك,малёк,моҳича,baliq bolasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-carp,carp,سمك شبوط,سمك الشبوط,карп,моҳии зағора,karp,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-crayfish,crayfish,جراد بحر نهري,جراد المياه العذبة,речной рак,харчанги дарёӣ,daryo qisqichbaqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-freshwater-crab,freshwater crab,سلطعون مياه عذبة,سرطان مياه عذبة,пресноводный краб,харчанги оби ширин,chuchuk suv qisqichbaqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-eggs,eggs,بيض,بيض,яйца,тухмҳо,tuxumlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,43
+dk-43-seal,seal,فقمة,فقمة,тюлень,тюлень,tyulen,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-penguin,penguin,بطريق,بطريق,пингвин,пингвин,pingvin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-sea-lion,sea lion,أسد البحر,أسد البحر,морской лев,шери баҳрӣ,dengiz sheri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-dolphin,dolphin,دولفين,دلفين,дельфин,делфин,delfin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-orca,orca,حوت قاتل,حوت أوركا,косатка,косатка,orka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-beluga-whale,beluga whale,حوت أبيض,حوت أبيض,белуха,кити сафед,oq kit,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-blue-whale,blue whale,حوت أزرق,حوت أزرق,синий кит,кити кабуд,ko'k kit,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-razor-clams,razor clams,محار سكين,محار شفرة,ракушки-перловицы,садафҳои дароз,uzun dengiz chig'anoqlari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-shrimp,shrimp,جمبري,روبيان,креветки,майгу,krevetka,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-clam,clam,محار,محار,моллюск,садаф,mollyusk,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-43-saltwater-crab,saltwater crab,سلطعون بحري,سرطان البحر,морской краб,харчанги баҳрӣ,dengiz qisqichbaqasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,43
+dk-44-hot-air-balloon,hot-air balloon,منطاد,منطاد هواء ساخن,воздушный шар,пуфаки ҳавои гарм,havo shari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-seaplane,seaplane,طيارة مائية,طائرة مائية,гидросамолёт,ҳавопаймои обӣ,gidrosamolyot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-plane,plane,طيارة,طائرة,самолёт,ҳавопаймо,samolyot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-car,car,عربية,سيارة,машина,мошин,mashina,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,44
+dk-44-ice-cream-truck,ice cream truck,عربية آيس كريم,شاحنة المثلجات,фургон с мороженым,мошини яхмосфурӯш,muzqaymoq mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-sport-utility-vehicle,sport-utility vehicle,عربية دفع رباعي,مركبة رياضية متعددة الاستخدامات,внедорожник,мошини SUV,yo'ltanlamas mashina,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-bike,bike,عجلة,دراجة,велосипед,велосипед,velosiped,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-police-car,police car,عربية شرطة,سيارة شرطة,полицейская машина,мошини полис,politsiya mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,44
+dk-44-dump-truck,dump truck,عربية نقل قلاب,شاحنة قلابة,самосвал,мошини худпарто,ag'darma yuk mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-camper-van,camper van,فان تخييم,عربة تخييم,кемпер,мошини сайёҳӣ,avtokemper,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-van,van,فان,شاحنة صغيرة,фургон,фургон,furgon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-ambulance,ambulance,إسعاف,سيارة إسعاف,скорая помощь,ёрии таъҷилӣ,tez yordam mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-fire-engine,fire engine,عربية إطفاء,سيارة إطفاء,пожарная машина,мошини оташнишонӣ,o't o'chirish mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-skateboarder,skateboarder,متزلج على لوح,متزلج على لوح,скейтбордист,скейтбордрон,skeytbordchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-kayak,kayak,كاياك,قارب كاياك,каяк,каяк,kayak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-speedboat,speedboat,لنش سريع,قارب سريع,скоростной катер,қаиқчаи тезрав,tezkor qayiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-rowboat,rowboat,مركب تجديف,قارب تجديف,гребная лодка,қаиқи белдор,eshkakli qayiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-44-fishing-boat,fishing boat,مركب صيد,قارب صيد,рыбацкая лодка,қаиқи моҳигирӣ,baliqchi qayig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,44
+dk-45-biplane,biplane,طيارة بجناحين,طائرة ثنائية السطح,биплан,ҳавопаймои дуҷиноҳа,ikki qanotli samolyot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-rescue-helicopter,rescue helicopter,هليكوبتر إنقاذ,مروحية إنقاذ,спасательный вертолёт,чархболи наҷот,qutqaruv vertolyoti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-glider,glider,طائرة شراعية,طائرة شراعية,планёр,планёр,planer,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-train,train,قطر,قطار,поезд,қатор,poyezd,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,45
+dk-45-garbage-truck,garbage truck,عربية زبالة,شاحنة قمامة,мусоровоз,мошини партовкаш,chiqindi mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,45
+dk-45-motorcycle,motorcycle,موتوسيكل,دراجة نارية,мотоцикл,мотосикл,mototsikl,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-race-car,race car,عربية سباق,سيارة سباق,гоночная машина,мошини пойга,poyga mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-tractor,tractor,جرار,جرار,трактор,трактор,traktor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,45
+dk-45-truck,truck,شاحنة,شاحنة,грузовик,мошини боркаш,yuk mashinasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-digger,digger,حفار,حفارة,экскаватор,экскаватор,ekskavator,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-bus,bus,أتوبيس,حافلة,автобус,автобус,avtobus,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,45
+dk-45-motor-scooter,motor scooter,سكوتر,دراجة نارية صغيرة,мотороллер,скутер,motoroller,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-cement-mixer,cement mixer,خلاطة أسمنت,خلاطة إسمنت,бетономешалка,бетономешалка,beton aralashtirgich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-scooter-rider,scooter rider,راكب سكوتر,راكب دراجة صغيرة,человек на самокате,ронандаи скутер,skuter haydovchisi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-runner,runner,عداء,عداء,бегун,даванда,yuguruvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-rescue-boat,rescue boat,قارب إنقاذ,قارب إنقاذ,спасательная лодка,қаиқи наҷот,qutqaruv qayig'i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-45-ferry,ferry,معدية,عبّارة,паром,паром,parom,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,45
+dk-45-sailboat,sailboat,مركب شراعي,قارب شراعي,парусная лодка,қаиқи бодбондор,yelkanli qayiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,45
+dk-50-firefighter,firefighter,رجل إطفاء,رجل إطفاء,пожарный,оташнишон,o't o'chiruvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-doctor,doctor,دكتور,طبيب,врач,духтур,shifokor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,50
+dk-50-nurse,nurse,ممرضة,ممرض,медсестра,ҳамшира,hamshira,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,50
+dk-50-fashion-designer,fashion designer,مصمم أزياء,مصمم أزياء,модельер,тарроҳи либос,kiyim dizayneri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-singer,singer,مغني,مغنٍّ,певец,овозхон,qo'shiqchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,50
+dk-50-scientist,scientist,عالم,عالِم,учёный,олим,olim,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-hairdresser,hairdresser,كوافير,مصفف شعر,парикмахер,мӯйсартарош,sartarosh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-artist,artist,فنان,فنان,художник,рассом,rassom,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-dentist,dentist,دكتور أسنان,طبيب أسنان,стоматолог,духтури дандон,tish shifokori,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,50
+dk-50-disc-jockey,disc jockey,دي جي,منسق موسيقى,диджей,диҷей,DJ,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-musician,musician,موسيقي,موسيقي,музыкант,мусиқинавоз,musiqachi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-astronaut,astronaut,رائد فضاء,رائد فضاء,космонавт,кайҳоннавард,kosmonavt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-builder,builder,بنّاء,بنّاء,строитель,сохтмончӣ,quruvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-teacher,teacher,مدرس,معلّم,учитель,омӯзгор,o'qituvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,50
+dk-50-librarian,librarian,أمين مكتبة,أمين مكتبة,библиотекарь,китобдор,kutubxonachi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,50
+dk-50-actor,actor,ممثل,ممثل,актёр,ҳунарпеша,aktyor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,50
+dk-51-soccer-player,soccer player,لاعب كورة,لاعب كرة قدم,футболист,футболбоз,futbolchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-chef,chef,شيف,طاهٍ,повар,ошпаз,oshpaz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-pilot,pilot,طيار,طيار,пилот,халабон,uchuvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-vet,vet,دكتور بيطري,طبيب بيطري,ветеринар,байтор,veterinar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-film-director,film director,مخرج أفلام,مخرج سينمائي,кинорежиссёр,коргардони филм,film rejissyori,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-dancer,dancer,راقص,راقص,танцор,раққос,raqqos,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-police-officer,police officer,ضابط شرطة,ضابط شرطة,полицейский,корманди полис,politsiyachi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-soldier,soldier,جندي,جندي,солдат,сарбоз,askar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,51
+dk-51-lawyer,lawyer,محامي,محامٍ,юрист,ҳуқуқшинос,advokat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,51
+dk-51-athlete,athlete,رياضي,رياضي,спортсмен,варзишгар,sportchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-president,president,رئيس,رئيس,президент,президент,prezident,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-babysitter,babysitter,جليسة أطفال,جليسة أطفال,няня,парастори кӯдак,enaga,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-writer,writer,كاتب,كاتب,писатель,нависанда,yozuvchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,51
+dk-51-engineer,engineer,مهندس,مهندس,инженер,муҳандис,muhandis,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,51
+dk-51-tennis-player,tennis player,لاعب تنس,لاعب تنس,теннисист,теннисбоз,tennischi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-gymnastics,gymnastics,جمباز,جمباز,гимнастика,гимнастика,gimnastika,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-music,music,موسيقى,موسيقى,музыка,мусиқӣ,musiqa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-martial-arts,martial arts,فنون قتالية,فنون قتالية,боевые искусства,ҳунарҳои размӣ,jang san'ati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-dancing,dancing,رقص,رقص,танцы,рақс,raqs,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-51-swimming,swimming,سباحة,سباحة,плавание,шино кардан,suzish,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,51
+dk-52-moon,moon,قمر,قمر,луна,моҳ,oy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,52
+dk-52-comet,comet,مذنب,مذنب,комета,думдор,kometa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-igloo,igloo,بيت جليدي,كوخ الإسكيمو,иглу,иглу,iglu,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-polar-bear,polar bear,دب قطبي,دب قطبي,белый медведь,хирси қутбӣ,oq ayiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-ice-fishing,ice fishing,صيد السمك على الجليد,الصيد تحت الجليد,подлёдная рыбалка,моҳидорӣ дар рӯи ях,muz ustida baliq ovlash,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-lions,lions,أسود,أسود,львы,шерҳо,sherlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-antelope,antelope,ظبي,ظبي,антилопа,оҳу,antilopa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-grasses,grasses,أعشاب,أعشاب,травы,алафҳо,o'tlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-diver,diver,غواص,غواص,водолаз,ғаввос,g'avvos,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-coral,coral,مرجان,مرجان,коралл,марҷон,marjon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,52
+dk-52-fish,fish,سمك,سمك,рыба,моҳӣ,baliq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,52
+dk-52-shipwreck,shipwreck,حطام سفينة,حطام سفينة,кораблекрушение,шикасти киштӣ,kema halokati,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-shark,shark,قرش,قرش,акула,акула,akula,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-52-seabed,seabed,قاع البحر,قاع البحر,морское дно,қаъри баҳр,dengiz tubi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,52
+dk-53-stars,stars,نجوم,نجوم,звёзды,ситораҳо,yulduzlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-sun,sun,شمس,شمس,солнце,офтоб,quyosh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,53
+dk-53-space-shuttle,space shuttle,مكوك فضائي,مكوك فضائي,космический шаттл,киштии кайҳонӣ,kosmik kema,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-rocket,rocket,صاروخ,صاروخ,ракета,мушак,raketa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-earth,Earth,كوكب الأرض,كوكب الأرض,Земля,сайёраи Замин,Yer sayyorasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-camel,camel,جمل,جمل,верблюд,шутур,tuya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,53
+dk-53-mountains,mountains,جبال,جبال,горы,кӯҳҳо,tog'lar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-valley,valley,وادي,وادٍ,долина,водӣ,vodiy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-cactus,cactus,صبار,صبار,кактус,кактус,kaktus,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-scorpion,scorpion,عقرب,عقرب,скорпион,каждум,chayon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-island,island,جزيرة,جزيرة,остров,ҷазира,orol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-lake,lake,بحيرة,بحيرة,озеро,кӯл,ko'l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,53
+dk-53-parrot,parrot,بغبغان,ببغاء,попугай,тӯтӣ,to'tiqush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,53
+dk-53-tree,tree,شجرة,شجرة,дерево,дарахт,daraxt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,53
+dk-53-tarantula,tarantula,عنكبوت رتيلاء,عنكبوت الرتيلاء,паук-птицеед,тортанак,tarantul,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-web,web,شبكة عنكبوت,شبكة عنكبوت,паутина,тори анкабут,o'rgimchak to'ri,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-beach,beach,شاطئ,شاطئ,пляж,соҳил,sohil,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-volcano,volcano,بركان,بركان,вулкан,вулқон,vulqon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-estuary,estuary,مصب النهر,مصب النهر,устье реки,резишгоҳи дарё,daryo quyilish joyi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-53-cliff,cliff,جرف صخري,جرف صخري,скала,харсанг,qoya,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,53
+dk-54-gray,gray,رمادي,رمادي,серый,хокистарранг,kulrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-black,black,أسود,أسود,чёрный,сиёҳ,qora,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-white,white,أبيض,أبيض,белый,сафед,oq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-pink,pink,وردي,وردي,розовый,гулобӣ,pushti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-yellow,yellow,أصفر,أصفر,жёлтый,зард,sariq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-gold,gold,ذهبي,ذهبي,золотой,тиллоӣ,oltinrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,54
+dk-54-red,red,أحمر,أحمر,красный,сурх,qizil,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-silver,silver,فضي,فضي,серебристый,нуқрагун,kumushrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,54
+dk-54-blue,blue,أزرق,أزرق,синий,кабуд,ko'k,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-green,green,أخضر,أخضر,зелёный,сабз,yashil,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,54
+dk-54-orange,orange,برتقالي,برتقالي,оранжевый,норанҷӣ,to'q sariq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-brown,brown,بني,بني,коричневый,қаҳваранг,jigarrang,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,54
+dk-54-purple,purple,بنفسجي,أرجواني,фиолетовый,бунафш,binafsha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-square,square,مربع,مربع,квадрат,мураббаъ,kvadrat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-oval,oval,بيضاوي,بيضاوي,овал,байзашакл,oval,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-rectangle,rectangle,مستطيل,مستطيل,прямоугольник,росткунҷа,to'rtburchak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-circle,circle,دائرة,دائرة,круг,доира,doira,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-triangle,triangle,مثلث,مثلث,треугольник,секунҷа,uchburchak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-heart,heart,شكل قلب,شكل قلب,сердце,шакли дил,yurak shakli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,54
+dk-54-diamond,diamond,معين,معين,ромб,ромб,romb,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-pentagon,pentagon,خماسي الأضلاع,خماسي الأضلاع,пятиугольник,панҷкунҷа,beshburchak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-semicircle,semicircle,نصف دائرة,نصف دائرة,полукруг,нимдоира,yarim doira,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-hexagon,hexagon,سداسي الأضلاع,سداسي الأضلاع,шестиугольник,шашкунҷа,olti burchak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-54-star,star,نجمة,نجمة,звезда,ситора,yulduz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,54
+dk-55-three,three,تلاتة,ثلاثة,три,се,uch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-zero,zero,صفر,صفر,ноль,сифр,nol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-one,one,واحد,واحد,один,як,bir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-two,two,اتنين,اثنان,два,ду,ikki,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-four,four,أربعة,أربعة,четыре,чор,to'rt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-five,five,خمسة,خمسة,пять,панҷ,besh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-six,six,ستة,ستة,шесть,шаш,olti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-seven,seven,سبعة,سبعة,семь,ҳафт,yetti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-eight,eight,تمانية,ثمانية,восемь,ҳашт,sakkiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-nine,nine,تسعة,تسعة,девять,нӯҳ,to'qqiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-ten,ten,عشرة,عشرة,десять,даҳ,o'n,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-eleven,eleven,حداشر,أحد عشر,одиннадцать,ёздаҳ,o'n bir,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-twelve,twelve,اتناشر,اثنا عشر,двенадцать,дувоздаҳ,o'n ikki,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-thirteen,thirteen,تلتاشر,ثلاثة عشر,тринадцать,сенздаҳ,o'n uch,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-fourteen,fourteen,اربعتاشر,أربعة عشر,четырнадцать,чордаҳ,o'n to'rt,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-fifteen,fifteen,خمستاشر,خمسة عشر,пятнадцать,понздаҳ,o'n besh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-sixteen,sixteen,ستاشر,ستة عشر,шестнадцать,шонздаҳ,o'n olti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-seventeen,seventeen,سبعتاشر,سبعة عشر,семнадцать,ҳабдаҳ,o'n yetti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-eighteen,eighteen,تمنتاشر,ثمانية عشر,восемнадцать,ҳаждаҳ,o'n sakkiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-nineteen,nineteen,تسعتاشر,تسعة عشر,девятнадцать,нуздаҳ,o'n to'qqiz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-twenty,twenty,عشرين,عشرون,двадцать,бист,yigirma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,55
+dk-55-one-million,one million,مليون,مليون,один миллион,як миллион,bir million,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-one-hundred,one hundred,مية,مئة,сто,сад,yuz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-55-one-thousand,one thousand,ألف,ألف,тысяча,ҳазор,ming,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,55
+dk-56-january,January,يناير,يناير,январь,январ,yanvar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-february,February,فبراير,فبراير,февраль,феврал,fevral,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-march,March,مارس,مارس,март,март,mart,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-daytime,daytime,النهار,النهار,день,рӯз,kunduz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-nighttime,nighttime,بالليل,الليل,ночь,шаб,kechasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-april,April,أبريل,أبريل,апрель,апрел,aprel,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-spring,Spring,الربيع,الربيع,весна,баҳор,bahor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,56
+dk-56-may,May,مايو,مايو,май,май,may,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-june,June,يونيو,يونيو,июнь,июн,iyun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-monday,Monday,الاثنين,الاثنين,понедельник,душанбе,dushanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-july,July,يوليو,يوليو,июль,июл,iyul,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-tuesday,Tuesday,الثلاثاء,الثلاثاء,вторник,сешанбе,seshanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-august,August,أغسطس,أغسطس,август,август,avgust,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-wednesday,Wednesday,الأربعاء,الأربعاء,среда,чоршанбе,chorshanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-september,September,سبتمبر,سبتمبر,сентябрь,сентябр,sentabr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-thursday,Thursday,الخميس,الخميس,четверг,панҷшанбе,payshanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-summer,Summer,الصيف,الصيف,лето,тобистон,yoz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,56
+dk-56-october,October,أكتوبر,أكتوبر,октябрь,октябр,oktabr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-friday,Friday,الجمعة,الجمعة,пятница,ҷумъа,juma,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-november,November,نوفمبر,نوفمبر,ноябрь,ноябр,noyabr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-saturday,Saturday,السبت,السبت,суббота,шанбе,shanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-december,December,ديسمبر,ديسمبر,декабрь,декабр,dekabr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-sunday,Sunday,الأحد,الأحد,воскресенье,якшанбе,yakshanba,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-56-fall,Fall,الخريف,الخريف,осень,тирамоҳ,kuz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,56
+dk-56-winter,Winter,الشتاء,الشتاء,зима,зимистон,qish,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,56
+dk-57-sunny,sunny,مشمس,مشمس,солнечный,офтобӣ,quyoshli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-cold,cold,ساقع,بارد,холодный,хунук,sovuq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,57
+dk-57-snowy,snowy,مثلج,مثلج,снежный,барфӣ,qorli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-hot,hot,حر,حار,жаркий,гарм,issiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-wet,wet,مبلول,مبتل,мокрый,тар,ho'l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-blue-skies,blue skies,السما صافية,سماء صافية,ясное небо,осмони соф,musaffo osmon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-rainy,rainy,ممطر,ممطر,дождливый,боронӣ,yomg'irli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-dry,dry,ناشف,جاف,сухой,хушк,quruq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,57
+dk-57-rainbow,rainbow,قوس قزح,قوس قزح,радуга,рангинкамон,kamalak,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-stormy,stormy,عاصف,عاصف,штормовой,тӯфонӣ,bo'ronli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-puddles,puddles,برك مياه,برك مياه,лужи,кӯлмакҳо,ko'lmaklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-cloudy,cloudy,غائم,غائم,облачный,абрнок,bulutli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-windy,windy,فيه هوا,عاصف,ветреный,шамолӣ,shamolli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-breezy,breezy,فيه نسمة هوا,ذو نسيم,с лёгким ветерком,насимдор,mayin shabada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-hail,hail,بَرَد,بَرَد,град,жола,do'l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-frosty,frosty,فيه صقيع,صقيعي,морозный,қировдор,qirovli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-blizzard,blizzard,عاصفة ثلجية,عاصفة ثلجية,метель,тӯфони барфӣ,qor bo'roni,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-foggy,foggy,ضبابي,ضبابي,туманный,туманнок,tumanli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-57-icy,icy,متجمد,جليدي,ледяной,яхбаста,muzli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,57
+dk-36-reading,reading,قراءة,قراءة,чтение,хониш,o‘qish,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,36
+dk-36-good-morning,good morning,صباح الخير,صباح الخير,доброе утро,субҳ ба хайр,xayrli tong,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,36
+dk-36-hooks,hooks,علاقات ملابس,خطافات,крючки,овезаҳо,ilgaklar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,36
+dk-36-dad,dad,بابا,أب,папа,падар,dada,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,36
+dk-36-coat,coat,جاكت,معطف,пальто,пальто,palto,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,36
+dk-36-song,song,أغنية,أغنية,песня,суруд,qo‘shiq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,36
+dk-36-sing,sing,يغني,يغني,петь,суруд хондан,kuylamoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,36
+dk-37-letters,letters,حروف,حروف,буквы,ҳарфҳо,harflar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-painting,painting,رسم,رسم,рисование,расмкашӣ,rasm chizish,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-easel,easel,حامل لوحة رسم,حامل لوحة الرسم,мольберт,мольберт,molbert,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-numbers,numbers,أرقام,أعداد,числа,рақамҳо,raqamlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-playtime,playtime,وقت اللعب,وقت اللعب,время игр,вақти бозӣ,o‘yin vaqti,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-computer,computer,كمبيوتر,حاسوب,компьютер,компютер,kompyuter,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-desk,desk,مكتب,مكتب,парта,миз,parta,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-jumping,jumping,القفز,القفز,прыжки,ҷаҳидан,sakrash,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-37-hopscotch,hopscotch,لعبة الحجلة,لعبة الحجلة,классики,хопскоч,klassika o‘yini,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,37
+dk-46-luggage,luggage,شنط السفر,أمتعة,багаж,бағоҷ,yuk,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,46
+dk-46-home,home,بيت,منزل,дом,хона,uy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,46
+dk-46-trip,trip,رحلة,رحلة,поездка,саёҳат,sayohat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,46
+dk-46-buildings,buildings,مباني,مبانٍ,здания,биноҳо,binolar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,46
+dk-47-swimming-pool,swimming pool,حمام سباحة,مسبح,бассейн,ҳавзи шиноварӣ,suzish havzasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,47
+dk-47-carnival,carnival,كرنفال,كرنفال,карнавал,карнавал,karnaval,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,47
+dk-47-zoo,zoo,حديقة الحيوان,حديقة الحيوان,зоопарк,боғи ҳайвонот,hayvonot bog‘i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,47
+dk-47-duck-pond,duck pond,بركة البط,بركة البط,пруд с утками,ҳавзи мурғобиҳо,o‘rdak hovuzi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,47
+dk-47-aquarium,aquarium,أكواريوم,حوض أسماك,аквариум,аквариум,akvarium,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,47
+dk-58-unicorn,unicorn,يونيكورن,وحيد القرن الأسطوري,единорог,якшох,yakka shoxli ot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-fairy,fairy,جنية,جنية,фея,парӣ,pari,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-witch,witch,ساحرة,ساحرة,ведьма,ҷодугарзан,jodugar ayol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-alien,alien,كائن فضائي,كائن فضائي,инопланетянин,мавҷуди кайҳонӣ,o‘zga sayyoralik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-godmother,godmother,العرّابة,العرّابة,крёстная мать,модари таъмидӣ,cho‘qintirgan ona,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-broomstick,broomstick,عصا المكنسة,عصا المكنسة,метла,ҷорӯб,supurgi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-crown,crown,تاج,تاج,корона,тоҷ,toj,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-servant,servant,خادم,خادم,слуга,хизматгор,xizmatkor,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,58
+dk-58-princess,princess,أميرة,أميرة,принцесса,малика,malika,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,58
+dk-58-queen,queen,ملكة,ملكة,королева,малика,qirolicha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-king,king,ملك,ملك,король,шоҳ,qirol,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,58
+dk-58-cauldron,cauldron,حلة كبيرة,قدر,котёл,дег,qozon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-toad,toad,علجوم,علجوم,жаба,ғук,baqa,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-horse-and-carriage,horse and carriage,حصان وعربة,حصان وعربة,лошадь и карета,аспу ароба,ot va arava,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-glass-slipper,glass slipper,حذاء زجاجي,حذاء زجاجي,хрустальная туфелька,кафши шишагӣ,shisha tufli,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-wand,wand,عصا سحرية,عصا سحرية,волшебная палочка,асои сеҳрнок,sehrli tayoqcha,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-explorer,explorer,مستكشف,مستكشف,исследователь,муҳаққиқ,tadqiqotchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-superhero,superhero,بطل خارق,بطل خارق,супергерой,қаҳрамони қудратманд,superqahramon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-beast,beast,وحش,وحش,чудовище,махлуқ,mahluq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-wizard,wizard,ساحر,ساحر,волшебник,ҷодугар,sehrgar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,58
+dk-58-cave,cave,كهف,كهف,пещера,ғор,g‘or,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,58
+dk-59-genie,genie,جني,جني,джинн,ҷинн,jin,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-giant,giant,عملاق,عملاق,великан,бузургҷусса,dev,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-monster,monster,وحش,وحش,монстр,ҳаюло,maxluq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-magic-carpet,magic carpet,سجادة سحرية,سجادة سحرية,ковёр-самолёт,қолини ҷодуӣ,sehrli gilam,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-dragon,dragon,تنين,تنين,дракон,аждаҳо,ajdarho,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-armor,armor,درع,درع,доспехи,зиреҳ,sovut,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-ghost,ghost,شبح,شبح,привидение,шабаҳ,arvoh,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-tower,tower,برج,برج,башня,бурҷ,minora,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,59
+dk-59-sword,sword,سيف,سيف,меч,шамшер,qilich,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-shield,shield,ترس,ترس,щит,сипар,qalqon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-knight,knight,فارس,فارس,рыцарь,рыцар,ritsar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,59
+dk-59-dinosaur,dinosaur,ديناصور,ديناصور,динозавр,динозавр,dinozavr,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-spy,spy,جاسوس,جاسوس,шпион,ҷосус,josus,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-pirate,pirate,قرصان,قرصان,пират,роҳзан,qaroqchi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-pirate-ship,pirate ship,سفينة قراصنة,سفينة قراصنة,пиратский корабль,киштии роҳзанҳо,qaroqchilar kemasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-treasure,treasure,كنز,كنز,сокровище,ганҷ,xazina,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-beanstalk,beanstalk,ساق الفاصولياء العملاقة,ساق الفاصولياء,бобовый стебель,пояи лӯбиё,loviya poyasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-mermaid,mermaid,حورية بحر,حورية البحر,русалка,парии обӣ,suv parisi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-coins,coins,عملات معدنية,عملات معدنية,монеты,тангаҳо,tangalar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-59-treasure-chest,treasure chest,صندوق كنز,صندوق كنز,сундук с сокровищами,сандуқи ганҷ,xazina sandig‘i,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,59
+dk-60-character,character,شخصية,شخصية,персонаж,қаҳрамон,qahramon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-brave,brave,شجاع,شجاع,храбрый,ҷасур,jasur,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,60
+dk-60-ice,ice,تلج,جليد,лёд,ях,muz,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-frozen,frozen,متجمّد,مجمّد,замёрзший,яхбаста,muzlagan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-falls-asleep,falls asleep,بينام,يخلد إلى النوم,засыпает,ба хоб меравад,uxlab qoladi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-wake-up,wake up,يصحى,يستيقظ,проснуться,бедор шудан,uyg‘onmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-microphone,microphone,ميكروفون,ميكروفون,микрофон,микрофон,mikrofon,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-singing,singing,غناء,غناء,пение,сурудхонӣ,qo‘shiq aytish,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-big,big,كبير,كبير,большой,калон,katta,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,60
+dk-60-small,small,صغير,صغير,маленький,хурд,kichik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,60
+dk-60-tiny,tiny,صغير جدًا,صغير للغاية,крошечный,бисёр хурд,juda kichik,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-60-shrink,shrink,يصغر,يتقلّص,уменьшаться,хурд шудан,kichraymoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,60
+dk-61-rebooting-machine,rebooting machine,آلة إعادة التشغيل,آلة إعادة التشغيل,машина перезагрузки,дастгоҳи азнавборкунӣ,qayta yuklash qurilmasi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,61
+dk-61-spell,spell,تعويذة,تعويذة,заклинание,ҷоду,afsun,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,61
+dk-61-happy-friends,happy friends,أصدقاء سعداء,أصدقاء سعداء,счастливые друзья,дӯстони хушбахт,baxtli do‘stlar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,61
+dk-61-happily-ever-after,happily ever after,وعاشوا في سعادة إلى الأبد,وعاشوا بسعادة إلى الأبد,и жили долго и счастливо,ва онҳо хушбахтона то абад зиндагӣ карданд,va ular uzoq va baxtli yashadilar,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,61
+dk-61-magical-palace,magical palace,قصر سحري,قصر سحري,волшебный дворец,қасри сеҳрнок,sehrli saroy,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,61
+dk-62-word,word,كلمة,كلمة,слово,калима,so‘z,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,previous-aligned-concept-set,62
+dk-62-sound,sound,صوت,صوت,звук,садо,tovush,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,wikidata-concept-labels-plus-egyptian-dictionary,62
+dk-62-symbol,symbol,رمز,رمز,символ,рамз,belgi,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-crunchy,crunchy,مقرمش,مقرمش,хрустящий,қирчиросӣ,qarsildoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-juicy,juicy,عصيري,كثير العصارة,сочный,сероб,shirali,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-fruit,fruit,فاكهة,فاكهة,фрукт,мева,meva,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-round,round,مدوّر,دائري,круглый,гирд,dumaloq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-grow,grow,يكبر,ينمو,расти,рӯидан,o‘smoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-noun,noun,اسم,اسم,существительное,исм,ot,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,62
+dk-62-verb,verb,فعل,فعل,глагол,феъл,fe’l,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,context-curated-plus-egyptian-dictionary,62
+dk-62-adjective,adjective,صفة,صفة,прилагательное,сифат,sifat,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-draw,draw,يرسم,يرسم,рисовать,расм кашидан,rasm chizmoq,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+dk-62-bouncy,bouncy,مرن وينطّ,مرن ويرتد,упругий,ҷастухезкунанда,sakrovchan,draft-needs-native-review,assistant-curated from the illustrated English label; reference source retained separately,,62
+commons-q11471-time,time,وقت,زمن,время,вақт,vaqt,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q573-day,day,يوم,يوم,день,рӯз,sutka,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q1368-money,money,فلوس,مال,деньги,пул,pul,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q11563-number,number,رقم,عدد,число,адад,son,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q571-book,book,كتاب,كتاب,книга,китоб,kitob,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q41487-court,court,محكمة,محكمة,суд,Додгоҳ,Sud,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q33767-hand,hand,إيد,يد,рука,даст,qoʻl,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q2095-food,food,اكل,طعام,пища,ғизо,oziq-ovqat,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q5-human,human,إنسان,إنسان,человек,инсон,odam,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q35535-police,police,شرطة,شرطة,полиция,полис,Politsiya,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q735-art,art,فن,فن,искусство,санъат,sanʼat,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q79007-street,street,شارع,شارع,улица,кӯча,koʻcha,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q188869-field,field,غيط,حقل زراعي,поле,замин,Dala,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q160151-price,price,سعر,سعر,цена,Нарх,narx,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q132041-key,key,مفتاح,مفتاح,ключ,Калид,Kalit,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q315-language,language,لغة,لغة,язык,забон,til,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q191067-article,article,مقاله,مقالة,статья,мақола,maqola,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q165-sea,sea,بحر,بحر,море,баҳр,dengiz,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q35831-sleep,sleep,نوم,نوم,сон,Хоб,Uyqu,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q42948-wall,wall,حيطة,جدار,стена,девор,devor,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q81938-pain,pain,وجع,ألم,боль,Дард,ogʻriq,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q48282-student,student,طالب,طالب,ученик,донишҷӯ,talaba,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q234460-text,text,نص,نص,текст,матн,matn,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q7860-nature,nature,طبيعة,طبيعة,природа,табиат,tabiat,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q27686-hotel,hotel,فندق,فندق,гостиница,Меҳмонхона,Otel,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q16533-judge,judge,قاضي,قاضٍ,судья,қозӣ,sudya,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q133492-letter,letter,جواب,رسالة مكتوبة,письмо,нома,maktub,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q44432-heat,heat,حرارة,حرارة,теплота,гармо,issiqlik,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q191360-foundation,foundation,أساس,أساس,фундамент,таҳкурсӣ,poydevor,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q1107656-garden,garden,جنينة,حديقة منزلية,сад,боғ,bogʻ,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q677-iron,iron,حديد,حديد,железо,оҳан,temir,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q2747456-prince,prince,امير,أمير,принц,шоҳзода,shahzoda,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q7925-rain,rain,مطر,مطر,дождь,Борон,Yomgʻir,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q156839-cook,cook,طباخ,طباخ,повар,сарошпаз,oshpaz,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q43164-kitchen,kitchen,مطبخ,مطبخ,кухня,ошпазхона,Oshxona,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q10990-meat,meat,لحمة,لحم,мясо,гӯшт,goʻsht,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q76768-shirt,shirt,قميص,قميص,рубашка,курта,Koʻylak,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q8242-literature,literature,ادب,أدب,литература,адабиёт,adabiyot,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q11032-newspaper,newspaper,جورنال,صحيفة,газета,рӯзнома,gazeta,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q174219-paint,paint,بوية,طلاء,краска,ранг,boʻyoq,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q218593-inch,inch,بوصة,بوصة,дюйм,инч,dyuym,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q23413-castle,castle,قلعة,قلعة,замок,қалъа,qalʼa,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q16560-palace,palace,قصر,قصر,дворец,кох,Saroy,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q8-happiness,happiness,سعادة,سعادة,счастье,бахт,baxt,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q1930187-journalist,journalist,صحفي,صحفي,журналист,рӯзноманигор,jurnalist,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q11457-cotton,cotton,قطن,قطن,хлопок,Пахта,Paxta,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q4817-column,column,عمود,عمود,колонна,Сутун,Ustun,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q22733-garage,garage,جراج,مرأب,гараж,Гараж,Garaj,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q163446-carpet,carpet,سجادة,سجاد,ковёр,Гилем,Gilam,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q39631-physician,physician,طبيب,طبيب,врач,пизишк,shifokor,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q774306-surgeon,surgeon,جراح,جراح,хирург,ҷарроҳ,Jarroh,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q168182-noon,noon,الضهر,الظهر,полдень,нисфирӯзӣ,Tush,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q353673-bride,bride,عروسة,عروس,невеста,арӯс,Kelin,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q553-tooth,tooth,سن,سن,зуб,дандон,tish,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q7946-mineral,mineral,معدني,معدن,минерал,минерал,mineral,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q23622-dictionary,dictionary,قاموس,معجم,словарь,фарҳанги луғат,lugʻat,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q12888135-candle,candle,شمعة,شمعة,свеча,шамъ,Sham,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q178024-dough,dough,عجين,عجينة خبز,тесто,хамир,xamir,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q41803-gram,gram,جرام,غرام,грамм,грамм,gramm,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q131746-perfume,perfume,عطر,عطر,духи,Атр,Atir,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q12516-pyramid,pyramid,هرم,هرم,пирамида,Аҳром,Ehrom,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q17514-graffiti,graffiti,جرافيتي,كتابة على الجدران,граффити,деворнигорӣ,graffitlar,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q44613-monastery,monastery,دير,دير,монастырь,Дайр,Monastirlar,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q14620-optics,optics,بصريات,بصريات,оптика,нуршиносӣ,Optika,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q169-mango,mango,مانجا,مانجو,манго,анба,mango,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q43742-oasis,oasis,واحة,واحة,оазис,Воҳа,voha,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q5292-encyclopedia,encyclopedia,موسوعة,موسوعة,энциклопедия,донишнома,ensiklopediya,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q179010-kebab,kebab,كباب,كباب,кебаб,Кабоб,Kabob,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q235585-blackboard,blackboard,سبورة,سبورة,классная доска,Тахтаи сиёҳ,Doska,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+commons-q854830-bridegroom,bridegroom,عريس,عريس,жених,Домод,Kuyov,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q143447-alabaster,alabaster,البسطر,مرمر,алебастр,Алебастр,Alebastr,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels,,
+commons-q48356-minaret,minaret,مئذنة,مئذنة,минарет,Манора,minora,source-aligned-needs-review,CLARIN-egyptian-plus-Wikidata-concept-labels with contextual corrections,,
+oxford-p15-classroom,classroom,فصل,قاعة الصف,класс,синфхона,sinfxona,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-auditorium,auditorium,قاعة احتفالات,قاعة احتفالات,актовый зал,толори ҷамъомад,majlislar zali,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-cafeteria,cafeteria,كافيتيريا,مقصف المدرسة,столовая,ошхона,oshxona,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-lockers,lockers,خزائن مدرسية,خزائن مدرسية,шкафчики,ҷевонҳо,shkafchalar,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-rest-rooms,rest rooms,حمامات,دورات مياه,туалеты,ҳоҷатхонаҳо,hojatxonalar,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-gym,gym,صالة رياضية,صالة رياضية,спортзал,толори варзиш,sport zali,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-principal,principal,مدير المدرسة,مدير المدرسة,директор,директор,direktor,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-track,track,مضمار الجري,مضمار,беговая дорожка,роҳи давидан,yugurish yo‘lagi,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
+oxford-p15-coach,coach,مدرب رياضي,مدرب رياضي,тренер,мураббӣ,murabbiy,draft-needs-native-review,English-Russian book label plus assistant-curated translations,Oxford English-Russian picture dictionary,15
