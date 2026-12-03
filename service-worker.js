@@ -1,5 +1,5 @@
 /* Offline shell plus all local vocabulary images. No image search or third-party runtime requests. */
-const VERSION = 'duo-v4-2026-12-02-1';
+const VERSION = 'duo-v4-2026-12-03-1';
 const SHELL_CACHE = VERSION + '-shell';
 const CONTENT_CACHE = 'duo-v4-content-v1';
 const RUNTIME_CACHE = 'duo-v4-runtime-v1';

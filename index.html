@@ -17,10 +17,10 @@
 <body>
   <div class="app-shell">
     <header class="topbar">
-      <div class="brand-block">
-        <div class="brand">Duo <span>V4</span></div>
-        <div class="tagline" id="brandTagline">Languages for the whole family</div>
-      </div>
+      <button class="brand-home" type="button" data-home="1" aria-label="Duo V4 home">
+        <span class="brand">Duo <span>V4</span></span>
+        <span class="tagline" id="brandTagline">Languages for the whole family</span>
+      </button>
       <div class="header-tools">
         <div class="ui-language-picker" id="uiLanguagePicker" aria-label="Interface language">
           <button type="button" data-ui-language="ru" title="Русский" aria-label="Русский">🇷🇺</button>
@@ -68,21 +68,6 @@
   </nav>
 
   <div class="toast" id="toast" role="status"></div>
-  <div class="welcome-overlay hide" id="welcomeOverlay" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
-    <form class="welcome-card" id="welcomeForm">
-      <h2 id="welcomeTitle">What is your name?</h2>
-      <div class="welcome-language-picker" aria-label="Choose interface language">
-        <button type="button" data-ui-language="ru" aria-label="Русский">🇷🇺</button><button type="button" data-ui-language="en" aria-label="English">🇬🇧</button>
-        <button type="button" data-ui-language="tg" aria-label="Тоҷикӣ">🇹🇯</button><button type="button" data-ui-language="uz" aria-label="O‘zbekcha">🇺🇿</button>
-        <button type="button" data-ui-language="arz" aria-label="العربية المصرية">🇪🇬</button><button type="button" data-ui-language="arb" aria-label="العربية الفصحى">🇸🇦</button>
-      </div>
-      <p class="welcome-multilingual">Как вас зовут? · ما اسمك؟ · اسمك إيه؟ · Номи шумо чист? · Ismingiz nima?</p>
-      <p id="welcomeText">Your name is stored only on this device. It is not sent anywhere.</p>
-      <input id="userNameInput" maxlength="32" autocomplete="given-name" aria-label="Your name" required>
-      <button class="btn full" id="welcomeSubmit" type="submit">Save</button>
-    </form>
-  </div>
-
   <script src="./locales.js"></script>
   <script src="./content-loader.js"></script>
   <script src="./app.js"></script>

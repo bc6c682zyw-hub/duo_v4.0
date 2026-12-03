@@ -83,7 +83,7 @@
     if (!['light','dark'].includes(settings.theme)) settings.theme = 'light';
     settings.rate = Math.min(1, Math.max(0.55, Number(settings.rate) || 0.70));
     return {
-      version:4, userName:String(saved.userName || '').slice(0,32),
+      version:4,
       items:saved.items && typeof saved.items === 'object' ? saved.items : {},
       answered:Number(saved.answered) || 0, correct:Number(saved.correct) || 0,
       matchCorrect:Number(saved.matchCorrect) || 0, listeningCorrect:Number(saved.listeningCorrect) || 0,
@@ -98,7 +98,7 @@
     /* Keep the learner's local name and preferences from V3; card IDs have changed, so old scores are not attached to new words. */
     try {
       const old = JSON.parse(localStorage.getItem('duoV3_local_v1') || 'null');
-      if (old) return normalizeState({userName:old.userName,settings:Object.assign({},old.settings || {},{uiLang:'en'})});
+      if (old) return normalizeState({settings:Object.assign({},old.settings || {},{uiLang:'en'})});
     } catch (_) {}
     return normalizeState({});
   }
@@ -179,17 +179,6 @@
     }
     const repeat = $('#audioRepeat');
     if (repeat) { repeat.title = t('repeat'); repeat.setAttribute('aria-label', t('repeat')); }
-    const welcome = $('#welcomeOverlay');
-    const nameInput = $('#userNameInput');
-    if (welcome && nameInput) {
-      welcome.classList.toggle('hide', !!state.userName);
-      nameInput.placeholder = t('yourName');
-      nameInput.setAttribute('aria-label', t('yourName'));
-    }
-    const welcomeTitle = $('#welcomeTitle'), welcomeText = $('#welcomeText'), submit = $('#welcomeSubmit');
-    if (welcomeTitle) welcomeTitle.textContent = t('yourName');
-    if (welcomeText) welcomeText.textContent = t('privacy');
-    if (submit) submit.textContent = t('save');
     setConnection();
     updateCacheUi();
     document.title = 'Duo V4 · ' + t('family');
@@ -233,6 +222,7 @@
   }
   function setPage(next) {
     page = next;
+    document.body.classList.toggle('home-page', page === 'home');
     render();
     document.querySelectorAll('#bottomNav button').forEach(button => button.classList.toggle('active', button.dataset.page === navTarget(next)));
     if (window.scrollTo) window.scrollTo({top:0,behavior:'smooth'});
@@ -264,7 +254,6 @@
     const errors = errorItems().length;
     const accuracy = state.answered ? Math.round(state.correct / state.answered * 100) : 0;
     return '<section class="home-hero"><h1>' + t('learnAtPace') + '</h1><p>' + esc(pairLabel()) + ' · ' + t('pairHelp') + '</p>' +
-      (state.userName ? '<div class="home-user">' + t('welcome') + ', ' + esc(state.userName) + '</div>' : '') +
       '<div class="stat-strip"><div class="stat"><b>' + pairPool().length + '</b><span>' + t('cardsInPair') + '</span></div>' +
       '<div class="stat"><b>' + learnedCount() + '</b><span>' + t('learned') + '</span></div>' +
       '<div class="stat"><b>' + accuracy + '%</b><span>' + t('accuracy') + '</span></div></div></section>' +
@@ -279,7 +268,7 @@
       '<div class="note-box" style="margin-top:12px"><b>' + t('available') + ': ' + DATA.length + ' ' + t('loaded') + '.</b> ' + t('allTranslations') + '</div>' +
       offlineSection() +
       '<div class="home-links"><a class="telegram-link" href="https://t.me/duov3" target="_blank" rel="noopener">' + t('contact') + ' · t.me/duov3</a></div>' +
-      '<div class="home-credit">' + t('special') + ' · <button type="button" class="link-button" data-edit-name>' + t('changeName') + '</button></div>';
+      '<div class="home-credit">' + t('special') + '</div>';
   }
   function makeQuizDeck(pool, count, index) {
     if (!pool.length) return [];
@@ -344,18 +333,11 @@
     }
     return shuffle([item].concat(result));
   }
-  function promptMarkup(item) {
+  function promptMarkup(item, quickMode) {
     const lang = state.settings.source;
     return '<button class="question-box" type="button" data-repeat="1"><span class="question-label">' + esc(languageName(lang)) + ' · ' +
       t('pronunciationHint') + '</span><span class="question-main ' + languageClass(lang) + '" data-keep-language>' + esc(sourceText(item)) +
-      '</span><span class="listen-tip">' + t('listenFirst') + '</span></button>';
-  }
-  function imageInReveal(item, active) {
-    const showImage = active.kind === 'picture' || state.settings.answerStyle !== 'translation';
-    const showTranslation = active.kind === 'picture' || state.settings.answerStyle !== 'picture';
-    return '<div class="answer-reveal good">' + (showImage ? itemImage(item) : '') +
-      (showTranslation ? '<b class="word-target ' + languageClass(state.settings.target) + '" data-keep-language>' + esc(targetText(item)) + '</b>' : '') +
-      '<small>' + esc(languageName(state.settings.target)) + '</small></div>';
+      '</span><span class="listen-tip">' + t(quickMode ? 'quickListenHint' : 'listenFirst') + '</span></button>';
   }
   function errorDetails(item) {
     return '<div class="error-box"><h3>✕ ' + t('errors') + '</h3>' +
@@ -373,11 +355,11 @@
     if (session.kind === 'dict' || session.kind === 'picture') {
       return '<section class="quiz-card dictionary-card"><div class="quiz-top"><span>' + esc(sessionTitle(session)) + ' · ' +
         (session.pos+1) + ' / ' + total + '</span><span class="progress-track"><i style="width:' + percent + '%"></i></span></div>' +
-        promptMarkup(item) + '<div class="answer-title">' + (selected == null ? t('revealHint') : t('answer')) + '</div>' +
-        (selected != null ? imageInReveal(item, session) : '') +
-        '<div class="question-actions"><button class="btn ' + (selected != null ? 'revealed-button' : '') + '" data-reveal-answer="1" ' +
-        (selected != null ? 'disabled' : '') + '>' + (selected != null ? '✓ ' + t('answer') : t('showAnswer')) + '</button>' +
-        '<button class="btn secondary" data-repeat="1">🔊 ' + t('repeat') + '</button></div></section>';
+        promptMarkup(item, true) + '<div class="answer-title">' + t('answer') + '</div>' +
+        '<button type="button" class="quick-answer-card answer-reveal good" data-quick-continue="1" aria-label="' + esc(t('answer') + ': ' + targetText(item) + '. ' + t('next')) + '">' +
+        (state.settings.answerStyle === 'translation' ? '<b class="word-target ' + languageClass(state.settings.target) + '" data-keep-language>' + esc(targetText(item)) + '</b>' :
+          (state.settings.answerStyle === 'picture' ? itemImage(item) : itemImage(item) + '<b class="word-target ' + languageClass(state.settings.target) + '" data-keep-language>' + esc(targetText(item)) + '</b>')) +
+        '<small>' + esc(languageName(state.settings.target)) + '</small></button></section>';
     }
     const choices = session.currentChoices || (session.currentChoices = choicesFor(item, 4));
     let feedback = '';
@@ -399,7 +381,7 @@
     }).join('');
     return '<section class="quiz-card"><div class="quiz-top"><span>' + esc(sessionTitle(session)) + ' · ' +
       (session.pos+1) + ' / ' + total + '</span><span class="progress-track"><i style="width:' + percent + '%"></i></span></div>' +
-      promptMarkup(item) + '<div class="answer-title">' + t('chooseCorrect') + '</div><div class="choices">' + choiceMarkup + '</div>' +
+      promptMarkup(item, false) + '<div class="answer-title">' + t('chooseCorrect') + '</div><div class="choices">' + choiceMarkup + '</div>' +
       feedback + '<div class="question-actions"><button class="btn secondary" data-repeat="1">🔊 ' + t('repeat') + '</button>' +
       (selected != null && !session.lastCorrect ? '<button class="btn" data-next="1">' + t('next') + '</button>' : '') + '</div></section>';
   }
@@ -424,14 +406,6 @@
     else { session.bad++; session.errors.push(item.id); record(item.id,false,session.kind); }
     render();
     if (correct) session.advanceTimer = setTimeout(advanceSession, 420);
-  }
-  function revealAnswer() {
-    if (!session || session.selected != null || !['dict','picture'].includes(session.kind)) return;
-    const item = session.items[session.pos];
-    session.selected = item.id; session.lastCorrect = true; session.good++;
-    record(item.id,true,session.kind);
-    render();
-    session.advanceTimer = setTimeout(advanceSession, 850);
   }
   function advanceSession() {
     if (!session) return;
@@ -496,8 +470,7 @@
       '<button class="more-card" data-open="sources"><span>ⓘ</span>' + t('sources') + '<small>' + t('sourceNote') + '</small></button></div>' +
       offlineSection() + '<section class="setup-card"><h2>' + t('speechNote').split('.')[0] + '</h2><p>' + t('speechNote') + '</p>' +
       '<button class="btn secondary full" data-speech-test="1">' + t('repeat') + '</button></section>' +
-      '<section class="setup-card"><h2>' + t('changeName') + '</h2><button class="btn secondary full" data-edit-name>' + t('changeName') + '</button>' +
-      '<button class="btn warn full" data-clear-progress="1" style="margin-top:9px">' + t('resetProgress') + '</button></section>';
+      '<section class="setup-card"><button class="btn warn full" data-clear-progress="1">' + t('resetProgress') + '</button></section>';
   }
   function renderSessionAndSpeakBatch() {
     render();
@@ -646,6 +619,7 @@
     const target = event.target.closest('button,[data-speak-id]');
     if (!target) return;
     if (target.dataset.uiLanguage) { setInterfaceLanguage(target.dataset.uiLanguage); return; }
+    if (target.dataset.home) { setPage('home'); return; }
     if (target.dataset.page) { setPage(target.dataset.page); return; }
     if (target.dataset.open) { setPage(target.dataset.open); return; }
     if (target.dataset.startQuiz != null) {
@@ -668,7 +642,15 @@
       beginMatch(errors); return;
     }
     if (target.dataset.answer != null) { handleAnswer(target.dataset.answer); return; }
-    if (target.dataset.revealAnswer) { revealAnswer(); return; }
+    if (target.dataset.quickContinue) {
+      if (!session || !['dict','picture'].includes(session.kind)) return;
+      const item = session.items[session.pos];
+      if (session.selected == null) {
+        session.selected = item.id; session.lastCorrect = true; session.good++;
+        record(item.id,true,session.kind);
+      }
+      advanceSession(); return;
+    }
     if (target.dataset.next) { advanceSession(); return; }
     if (target.dataset.repeat || target.id === 'audioRepeat') { repeatCurrent(); return; }
     if (target.dataset.matchLeft != null) { chooseMatchLeft(target.dataset.matchLeft); return; }
@@ -685,10 +667,6 @@
       applyStaticUi(); save(); render(); return;
     }
     if (target.dataset.cacheImages != null) { requestOfflineCache(); return; }
-    if (target.hasAttribute('data-edit-name')) {
-      $('#welcomeOverlay').classList.remove('hide'); $('#userNameInput').value = state.userName || '';
-      $('#userNameInput').focus(); return;
-    }
     if (target.dataset.speakId != null) {
       const item = itemById.get(target.dataset.speakId);
       const lang = target.dataset.speakLang || state.settings.source;
@@ -697,7 +675,7 @@
     }
     if (target.dataset.clearProgress) {
       if (window.confirm(t('resetConfirm'))) {
-        state = normalizeState({userName:state.userName,settings:state.settings});
+        state = normalizeState({settings:state.settings});
         save(); setPage('home'); toast(t('resetDone'));
       }
     }
@@ -784,13 +762,6 @@
     fillControls();
     document.addEventListener('click',handleClick);
     document.addEventListener('keydown',handleKeyboard);
-    document.addEventListener('submit',event => {
-      if (event.target.id !== 'welcomeForm') return;
-      event.preventDefault();
-      const value = $('#userNameInput').value.trim();
-      if (!value) return;
-      state.userName = value.slice(0,32); save(); applyStaticUi(); render();
-    });
     $('#sourceLanguage').addEventListener('change',handleSettingsChange);
     $('#targetLanguage').addEventListener('change',handleSettingsChange);
     $('#answerStyle').addEventListener('change',handleSettingsChange);
@@ -804,6 +775,7 @@
   function render() {
     const content = $('#content');
     if (!content) return;
+    document.body.classList.toggle('home-page', page === 'home');
     const views = {home:renderHome,quizSetup:renderQuizSetup,dictSetup:() => renderDictionarySetup(false),
       pictureSetup:() => renderDictionarySetup(true),listenSetup:renderListenSetup,matchSetup:renderMatchSetup,
       session:renderSession,result:renderResult,errors:renderErrors,stats:renderStats,more:renderMore,sources:renderSources,match:renderMatch};
